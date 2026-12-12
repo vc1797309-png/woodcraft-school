@@ -1,0 +1,24 @@
+.blueprint { margin:18px 0 0; color:inherit; }
+.blueprint svg { display:block; width:100%; height:auto; }
+.project-visual:has(.blueprint-compact) { height:120px; }
+.blueprint-compact { margin:0; height:120px; opacity:.9; }
+.blueprint-compact svg { height:120px; }
+.bp-line { fill:none; stroke:currentColor; stroke-width:1.6; stroke-linejoin:round; }
+.bp-fill { fill:currentColor; fill-opacity:.1; stroke:currentColor; stroke-width:1.6; stroke-linejoin:round; }
+.bp-thin { fill:none; stroke:currentColor; stroke-width:.8; opacity:.65; }
+.bp-hidden { fill:none; stroke:currentColor; stroke-width:.9; stroke-dasharray:4 3; opacity:.6; }
+.bp-dim { stroke:#a9583d; stroke-width:.9; fill:none; }
+.bp-dim-text { fill:#a9583d; font:10px var(--app-font-mono); }
+.bp-label { fill:currentColor; opacity:.6; font:9px var(--app-font-mono); letter-spacing:.08em; text-transform:uppercase; }
+.blueprint-compact .bp-dim,.blueprint-compact .bp-dim-text,.blueprint-compact .bp-label { display:none; }
+.blueprint-sheet { padding:16px; background:#e7e1d1; border:1px solid #cfc6b2; color:var(--forest-ink);
+  background-image:linear-gradient(#d6cfbd 1px,transparent 1px),linear-gradient(90deg,#d6cfbd 1px,transparent 1px); background-size:20px 20px; }
+.blueprint-head { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; align-items:baseline; margin-bottom:8px; }
+.blueprint-head strong { font:500 17px var(--app-font-serif); }
+.blueprint-level { font:10px var(--app-font-mono); padding:4px 8px; border-radius:999px; background:#eedbd2; color:#97513b; }
+.blueprint-disclaimer { margin:10px 0 0!important; font-size:11px!important; line-height:1.6!important; color:#6c6658!important; }
+.blueprint-lists { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:6px; }
+.blueprint-lists h4 { margin:14px 0 6px; font:600 12px var(--app-font-sans); color:var(--forest-mid); }
+.blueprint-lists ul { margin:0; padding-left:18px; list-style:disc; }
+.blueprint-lists li { font-size:12px!important; line-height:1.6!important; margin:0 0 4px!important; }
+@media (max-width:560px) { .blueprint-lists { grid-template-columns:1fr; gap:0; } .blueprint-sheet { padding:10px; } .blueprint-sheet .bp-dim-text { font-size:12px; } }

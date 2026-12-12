@@ -1,0 +1,10 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+command = "PORT=25441 BASE_PATH=/ pnpm --filter @workspace/woodcraft-school run build"
+publish = "dist/public"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200

@@ -1,0 +1,7 @@
+{
+  "glue": ["restoration_cracks_chips", "restoration_joints_hardware"],
+  "varnish": ["restoration_cleaning_stripping", "restoration_finishes"],
+  "oil": ["restoration_patina_toning", "restoration_care_prevention"],
+  "wax": ["restoration_patina_toning", "restoration_care_prevention"],
+  "joint-tenon": ["restoration_joints_hardware"]
+}

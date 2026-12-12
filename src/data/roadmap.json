@@ -1,0 +1,44 @@
+{
+  "title": "Маршрут ученика",
+  "intro": "От подготовленного рабочего места к первой полке. Отметки уже пройденных уроков сохраняются в этом браузере.",
+  "stages": [
+    {
+      "id": "workplace",
+      "title": "Как организовать место",
+      "description": "Устойчивый верстак, фиксация детали и порядок.",
+      "estimatedTime": "1–2 дня",
+      "lessonIds": ["bench"],
+      "exerciseIds": ["saw-line", "square-end", "plane-chamfer", "drill-exit"]
+    },
+    {
+      "id": "measure-and-wood",
+      "title": "Разметить и выбрать древесину",
+      "description": "Базовая кромка, размеры, волокна и состояние доски.",
+      "estimatedTime": "2–3 дня",
+      "lessonIds": ["measure", "grain"],
+      "exerciseIds": ["gauge-lines", "dowel-jig", "jigsaw-curve", "sand-sequence", "lap-joint-fit", "glue-test-joint"]
+    },
+    {
+      "id": "first-operations",
+      "title": "Освоить первые операции",
+      "description": "Пиление, строгание и аккуратное сверление.",
+      "estimatedTime": "3–5 дней",
+      "lessonIds": ["saw", "planing", "drilling"]
+    },
+    {
+      "id": "joints-and-glue",
+      "title": "Собрать точные соединения",
+      "description": "Сухая примерка, подгонка и контролируемая склейка.",
+      "estimatedTime": "4–7 дней",
+      "lessonIds": ["joint", "glue"]
+    },
+    {
+      "id": "wardrobe",
+      "title": "Полка для мелочей",
+      "description": "Доступный первый проект: прямые резы, простая разметка и сборка на шурупах.",
+      "estimatedTime": "4–6 часов",
+      "projectId": "shelf",
+      "quizId": "first-project"
+    }
+  ]
+}

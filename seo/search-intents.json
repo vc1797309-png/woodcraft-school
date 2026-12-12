@@ -1,0 +1,124 @@
+{
+  "language": "ru",
+  "method": "Assign one primary intent to each canonical route; use related lessons and projects as narrower supporting pages.",
+  "searchVolume": null,
+  "marketEvidence": "Live Google results were not available in this run (search service returned HTTP 402); Yandex served a verification challenge. Query examples are intent hypotheses, not measured demand or a claimed SERP sample.",
+  "canonicalRouteOwnership": [
+    {
+      "pattern": "/",
+      "intent": "Выбрать учебный маршрут по столярному делу с нуля.",
+      "queryExamples": ["столярное дело с нуля", "столярное дело для начинающих"]
+    },
+    {
+      "pattern": "/lessons",
+      "intent": "Подобрать уроки по столярной теме, уровню и длительности.",
+      "queryExamples": ["уроки столярного дела", "обучение столярному делу для начинающих"]
+    },
+    {
+      "pattern": "/projects",
+      "intent": "Выбрать столярное изделие по сложности и посмотреть доступные чертежи.",
+      "queryExamples": ["простые столярные проекты", "чертежи изделий из дерева"]
+    },
+    {
+      "pattern": "/knowledge",
+      "intent": "Найти справочную информацию о древесине, мастерской, безопасности и типичных ошибках.",
+      "queryExamples": ["справочник столяра", "породы дерева и столярная мастерская"]
+    },
+    {
+      "pattern": "/growth",
+      "intent": "Выбрать направление обучения столярному делу после освоения основ.",
+      "queryExamples": ["что изучать после основ столярного дела", "дальнейшее обучение столярному делу"]
+    },
+    {
+      "pattern": "/lessons/{lessonId}",
+      "intent": "Получить ответ по одной конкретной операции, инструменту, породе древесины или соединению.",
+      "queryExamples": ["как пилить ручной пилой по дереву", "породы древесины свойства и выбор", "шиповое соединение как собрать"]
+    },
+    {
+      "pattern": "/projects/{projectId}",
+      "intent": "Найти чертёж, материалы и последовательность изготовления конкретного изделия.",
+      "queryExamples": ["чертёж деревянной полки с размерами", "чертёж табурета из дерева"]
+    },
+    {
+      "pattern": "/safety-infographic",
+      "intent": "Быстро проверить базовые правила безопасности перед работой."
+    },
+    {
+      "pattern": "/statistics",
+      "intent": "Оценить ориентировочную стоимость древесины, изучить регионы поставок и рассчитать объём материала.",
+      "queryExamples": ["калькулятор стоимости древесины", "где купить древесину породы по регионам"]
+    }
+  ],
+  "topicAssignments": [
+    {
+      "topic": "Начало обучения",
+      "primaryPath": "/",
+      "supportingPaths": ["/lessons", "/lessons/workshop_setup_guide", "/lessons/bench", "/lessons/measure", "/lessons/saw", "/lessons/woodwork-overview"],
+      "distinction": "Главная помогает начать маршрут; каталог уроков позволяет выбрать тему, а отдельные уроки отвечают на практические вопросы."
+    },
+    {
+      "topic": "Породы древесины",
+      "primaryPath": "/knowledge",
+      "supportingPaths": ["/lessons/species-guide", "/lessons/grain", "/lessons/drying"],
+      "distinction": "Справочник сравнивает породы; соседние уроки отдельно объясняют осмотр доски и влажность."
+    },
+    {
+      "topic": "Ручной, электроинструмент и станки",
+      "primaryPathPattern": "/lessons/{lessonId}",
+      "supportingPaths": ["/lessons/saw", "/lessons/plane", "/lessons/chisels", "/lessons/sharpening", "/lessons/grinding-machines", "/lessons/drum-sander", "/lessons/clamps", "/lessons/drill", "/lessons/dowel-joiner", "/lessons/circular-saw", "/lessons/wood-lathe", "/lessons/miter-saw", "/lessons/scroll-saw", "/lessons/mortiser", "/lessons/cnc-machines"],
+      "distinction": "Каталог уроков объединяет инструменты; каждая отдельная страница отвечает за конкретный инструмент и операцию."
+    },
+    {
+      "topic": "Столярные соединения",
+      "primaryPathPattern": "/lessons/joint-{type}",
+      "supportingPaths": ["/lessons/joint-butt", "/lessons/joint-lap", "/lessons/joint-dowels", "/lessons/joint-groove", "/lessons/joint-tenon", "/lessons/joint-finger", "/lessons/joint-dovetail"],
+      "distinction": "У каждого соединения отдельный запрос по его названию; обзорные уроки не подменяют инструкции по конкретному узлу."
+    },
+    {
+      "topic": "Проекты и чертежи",
+      "primaryPath": "/projects",
+      "supportingPaths": ["/projects/shelf", "/projects/stool", "/projects/table", "/projects/wardrobe", "/projects/end-grain-board", "/projects/turned-vase"],
+      "distinction": "Каталог помогает выбрать изделие, а каждая страница проекта содержит отдельные чертёж, материалы и этапы."
+    },
+    {
+      "topic": "Рынок древесины и планирование",
+      "primaryPath": "/statistics",
+      "supportingPaths": ["/lessons/species-guide", "/lessons/drying", "/projects/shelf"],
+      "distinction": "Статистическая страница даёт ориентиры для бюджета и регионального наличия; уроки объясняют свойства пород и подготовку доски."
+    },
+    {
+      "topic": "Клеи и склеивание древесины",
+      "primaryPath": "/lessons/adhesives",
+      "supportingPaths": ["/lessons/glue", "/lessons/epoxy-slab", "/lessons/varnish", "/lessons/oil", "/lessons/wax"],
+      "distinction": "Новый урок объясняет группы клеёв и время выдержки; смежные материалы раскрывают сухую сборку и финишные покрытия."
+    },
+    {
+      "topic": "Реставрация и уход за мебелью",
+      "primaryPathPattern": "/lessons/restoration_{topic}",
+      "supportingPaths": ["/lessons/restoration_assessment", "/lessons/restoration_cleaning_stripping", "/lessons/restoration_cracks_chips", "/lessons/restoration_veneer", "/lessons/restoration_finishes", "/lessons/restoration_care_prevention"],
+      "distinction": "Уроки отвечают на отдельные вопросы оценки, разборки, ремонта, финиша и профилактики; общий учебный маршрут остаётся самостоятельным."
+    }
+  ],
+  "referenceSectionPolicy": [
+    {
+      "sectionAnchor": "/knowledge#drawings",
+      "canonicalPath": "/knowledge",
+      "supportingPaths": ["/lessons/measure", "/projects/shelf", "/projects/end-grain-board"]
+    },
+    {
+      "sectionAnchor": "/knowledge#supplies",
+      "canonicalPath": "/knowledge",
+      "supportingPaths": ["/lessons/glue", "/lessons/driver", "/projects/box"]
+    },
+    {
+      "sectionAnchor": "/knowledge#dust-extraction",
+      "canonicalPath": "/knowledge",
+      "supportingPaths": ["/safety-infographic", "/lessons/random-orbit"]
+    },
+    {
+      "sectionAnchor": "/knowledge#finishes",
+      "canonicalPath": "/knowledge",
+      "supportingPaths": ["/lessons/varnish", "/lessons/oil", "/lessons/wax"]
+    }
+  ]
+}

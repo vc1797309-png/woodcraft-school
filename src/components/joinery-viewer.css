@@ -1,0 +1,22 @@
+.joinery-viewer { margin:16px 0 22px; padding:15px; border:1px solid #d3cbb9; border-radius:12px; background:#f1eee4; }
+.joinery-viewer-head { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; margin-bottom:10px; }
+.joinery-viewer-head h4 { margin:4px 0 0; color:var(--forest-ink); font:500 21px var(--app-font-serif); }
+.joinery-viewer-mode { display:flex; flex-wrap:wrap; gap:5px; }
+.joinery-viewer-mode button { min-height:40px; padding:8px 11px; border:1px solid #c7c1b4; border-radius:6px; background:#f8f6f0; color:#566057; font-size:10px; cursor:pointer; }
+.joinery-viewer-mode button[aria-pressed="true"] { border-color:var(--forest-mid); background:var(--forest-mid); color:#f5f1e8; }
+.joinery-viewer-mode button:focus-visible,.joinery-viewer-controls button:focus-visible { outline:2px solid #a9583d; outline-offset:2px; }
+.joinery-viewer-stage { position:relative; min-height:300px; overflow:hidden; border:1px solid #d5d0c4; border-radius:9px; background:#eee9dd; }
+.joinery-viewer-stage canvas { display:block; width:100%; height:300px; touch-action:none; }
+.joinery-viewer-message { position:absolute; inset:0; display:grid; place-items:center; margin:0; padding:20px; color:#59645a; font-size:12px; text-align:center; pointer-events:none; }
+.joinery-viewer-message.is-error { color:#86513d; }
+.joinery-viewer-controls { position:absolute; right:9px; bottom:9px; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:5px; }
+.joinery-viewer-controls button { min-width:38px; min-height:38px; padding:6px 9px; border:1px solid #c9c3b7; border-radius:7px; background:#faf8f3ed; color:var(--forest-mid); font-size:14px; cursor:pointer; }
+.joinery-viewer-controls button:last-child { font-size:10px; }
+.joinery-viewer-controls button:hover { background:#e5e9df; }
+.joinery-viewer-help { margin:9px 0 0; color:#6e7167; font-size:10px; line-height:1.6; }
+@media (max-width:650px) {
+  .joinery-viewer-head { align-items:flex-start; flex-direction:column; }
+  .joinery-viewer-stage,.joinery-viewer-stage canvas { min-height:260px; height:260px; }
+  .joinery-viewer-controls { left:8px; right:8px; bottom:8px; }
+  .joinery-viewer-controls button { flex:1 1 35px; }
+}

@@ -1,0 +1,19 @@
+.lesson-cross-references { margin-top:26px; }
+.lesson-related-projects { margin-bottom:20px; padding:18px 20px; border:1px solid #d7d1c2; border-radius:8px; background:#f7f4eb; }
+.lesson-related-projects h3 { margin:0 0 10px; color:var(--forest-mid); font:600 14px/1.4 var(--app-font-sans); }
+.lesson-related-projects ul { display:flex; flex-wrap:wrap; gap:8px 16px; margin:0; padding:0; list-style:none; }
+.lesson-related-projects a { display:inline-flex; align-items:center; gap:6px; min-height:40px; color:var(--forest-mid); font-size:13px; text-underline-offset:3px; }
+.lesson-next-step { display:flex; align-items:center; gap:12px; min-height:68px; padding:15px 19px; border-radius:6px; background:var(--forest-mid); color:#f8f5ed; text-decoration:none; transition:background .2s,transform .2s; }
+.lesson-next-step:hover { background:#244638; transform:translateY(-1px); }
+.lesson-next-step span { color:#d6dfd4; font:10px/1.4 var(--app-font-mono); letter-spacing:.08em; text-transform:uppercase; }
+.lesson-next-step strong { flex:1; font:500 18px/1.3 var(--app-font-serif); }
+.lesson-next-step:focus-visible { outline:3px solid #a9583d; outline-offset:3px; }
+@media (max-width:600px) {
+  .lesson-related-projects { padding:15px; }
+  .lesson-related-projects ul { display:grid; }
+  .lesson-next-step { align-items:flex-start; }
+  .lesson-next-step { flex-wrap:wrap; }
+  .lesson-next-step span { flex-basis:calc(100% - 28px); }
+  .lesson-next-step strong { flex-basis:calc(100% - 30px); font-size:17px; }
+  .lesson-next-step svg { margin-top:3px; }
+}

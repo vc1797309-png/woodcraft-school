@@ -1,0 +1,30 @@
+.lesson-mistakes {
+  margin: 18px 0;
+  padding: 0 13px;
+  border: 1px solid #ded1bc;
+  border-left: 3px solid #a87543;
+  border-radius: 10px;
+  background: #f7f3e9;
+  color: #5b5548;
+}
+.lesson-mistakes summary {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 9px;
+  color: #7b5b34;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.lesson-mistakes summary::-webkit-details-marker { display: none; }
+.lesson-mistakes summary:focus-visible { outline: 2px solid var(--forest-mid); outline-offset: 3px; border-radius: 4px; }
+.lesson-mistakes-chevron { margin-left: auto; transition: transform .18s ease; }
+.lesson-mistakes[open] .lesson-mistakes-chevron { transform: rotate(180deg); }
+.lesson-mistakes ul { margin: 0; padding: 0 0 13px 24px; color: #686154; font-size: 12px; line-height: 1.65; }
+.lesson-mistakes li { margin: 0 0 5px; }
+.lesson-mistakes li:last-child { margin-bottom: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .lesson-mistakes-chevron { transition: none; }
+}

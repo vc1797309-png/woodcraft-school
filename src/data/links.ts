@@ -1,0 +1,242 @@
+// Stable IDs only: titles and URLs are resolved from the actual catalog.
+export type MaterialLink = {
+  kind: 'lesson' | 'project';
+  id: string;
+  label: string;
+  href: string;
+  group: 'Проекты' | 'Уроки' | 'Инструменты';
+};
+type LessonRelation = { projectIds: string[]; lessonIds: string[]; note?: string };
+type ProjectRelation = { lessonIds: string[]; toolIds: string[] };
+type LessonLabel = { id: string; title: string };
+type ProjectLabel = { id: string; name: string };
+
+export const lessonLinks: Record<string, LessonRelation> = {
+  workshop_setup_guide: { projectIds:['storage-bench'], lessonIds:['bench','dust-extraction'] },
+  bench: { projectIds:['shelf','box'], lessonIds:['measure','saw'] },
+  measure: { projectIds:['shelf','table'], lessonIds:['measuring-rule','measuring-square'] },
+  grain: { projectIds:['table','storage-bench'], lessonIds:['species-guide','drying'] },
+  'species-guide': { projectIds:['shelf','table'], lessonIds:['grain','drying'] },
+  saw: { projectIds:['shelf','box'], lessonIds:['sawing','measure'] },
+  plane: { projectIds:['stool','table'], lessonIds:['planing','grain'] },
+  chisels: { projectIds:['chair','stool'], lessonIds:['plane','mortiser'] },
+  'wood-carving': {
+    projectIds:['chair','carved-panel'], lessonIds:['chisels','sharpening'],
+    note:'Резные накладки и панели — декоративная часть проекта; не уменьшайте без расчёта сечение несущих деталей.',
+  },
+  'dowel-joiner': { projectIds:['stool','chair'], lessonIds:['joint','joint-dowels'] },
+  adhesives: { projectIds:['table','chair'], lessonIds:['glue','drying'] },
+  'epoxy-slab': { projectIds:['table'], lessonIds:['adhesives','glue'] },
+  sharpening: { projectIds:['chair','stool'], lessonIds:['chisels','plane'] },
+  'grinding-machines': { projectIds:['chair','stool'], lessonIds:['sharpening','chisels'] },
+  'drum-sander': { projectIds:['table','door'], lessonIds:['jointers-planer','random-orbit'] },
+  'woodwork-overview': { projectIds:['stool','table'], lessonIds:['bench','jointers-planer'] },
+  clamps: { projectIds:['table','chair'], lessonIds:['glue','adhesives'] },
+  drill: { projectIds:['shelf','box'], lessonIds:['drilling','driver'] },
+  joint: { projectIds:['stool','chair'], lessonIds:['dowel-joiner','glue'] },
+  finish: { projectIds:['shelf','table'], lessonIds:['random-orbit','oil'] },
+  sawing: { projectIds:['box','birdhouse'], lessonIds:['saw','circular-saw'] },
+  planing: { projectIds:['table','stool'], lessonIds:['plane','jointers-planer'] },
+  drilling: { projectIds:['shelf','stool'], lessonIds:['drill','drill-press'] },
+  glue: { projectIds:['table','chair'], lessonIds:['joint-tenon','adhesives'] },
+  drying: { projectIds:['table','door'], lessonIds:['grain','species-guide'] },
+  varnish: { projectIds:['dresser','wardrobe'], lessonIds:['finish','random-orbit'] },
+  oil: { projectIds:['table','bed'], lessonIds:['finish','wax'] },
+  wax: { projectIds:['box','dresser'], lessonIds:['oil','finish'] },
+  driver: { projectIds:['shelf','box'], lessonIds:['drill','drilling'] },
+  jigsaw: { projectIds:['birdhouse','storage-bench'], lessonIds:['sawing','scroll-saw'] },
+  'circular-saw': { projectIds:['table','wardrobe'], lessonIds:['sawing','measure'] },
+  router: { projectIds:['door','table'], lessonIds:['joint-groove','joint-tenon'] },
+  'random-orbit': { projectIds:['table','bed'], lessonIds:['finish','oil'] },
+  'table-saw': { projectIds:['dresser','wardrobe'], lessonIds:['circular-saw','measuring-rule'] },
+  'band-saw': { projectIds:['chair','armchair'], lessonIds:['sawing','scroll-saw'] },
+  'drill-press': { projectIds:['chair','stool'], lessonIds:['drilling','joint-dowels'] },
+  'jointers-planer': { projectIds:['table','door'], lessonIds:['planing','grain'] },
+  'joint-butt': { projectIds:['shelf','birdhouse'], lessonIds:['driver','glue'] },
+  'joint-lap': { projectIds:['window','storage-bench'], lessonIds:['measure','sawing'] },
+  'joint-dowels': { projectIds:['stool','chair'], lessonIds:['drilling','dowel-joiner'] },
+  'joint-groove': { projectIds:['box','dresser'], lessonIds:['router','measuring-gauge'] },
+  'joint-tenon': { projectIds:['chair','door'], lessonIds:['mortiser','measuring-knife'] },
+  'joint-finger': { projectIds:['box','dresser'], lessonIds:['sawing','glue'] },
+  'joint-dovetail': { projectIds:['box','dresser'], lessonIds:['joint-finger','measuring-bevel'] },
+  'measuring-rule': { projectIds:['table','wardrobe'], lessonIds:['measure','measuring-caliper'] },
+  'measuring-square': { projectIds:['shelf','window'], lessonIds:['measure','measuring-bevel'] },
+  'measuring-bevel': { projectIds:['chair','armchair'], lessonIds:['measuring-square','miter-saw'] },
+  'measuring-gauge': { projectIds:['door','table'], lessonIds:['measuring-knife','joint-tenon'] },
+  'measuring-knife': { projectIds:['box','door'], lessonIds:['measuring-gauge','joint-groove'] },
+  'measuring-caliper': { projectIds:['stool','table'], lessonIds:['measuring-rule','drilling'] },
+  'wood-lathe': {
+    projectIds:['stool','table'], lessonIds:['grain','measuring-caliper'],
+    note:'Точёные ножки — возможное усложнение после очного обучения, а не часть приведённых планов с прямыми ножками. Такая замена требует отдельной проработки сечений и соединений.',
+  },
+  'miter-saw': { projectIds:['stool','table'], lessonIds:['measuring-bevel','sawing'] },
+  'scroll-saw': {
+    projectIds:['birdhouse','box'], lessonIds:['jigsaw','sawing'],
+    note:'Лобзиковый станок пригодится для необязательного декоративного контура или накладки; базовые проекты можно выполнить без него.',
+  },
+  mortiser: { projectIds:['chair','door'], lessonIds:['joint-tenon','measuring-gauge'] },
+  'cnc-machines': {
+    projectIds:['door','dresser'], lessonIds:['router','table-saw'],
+    note:'ЧПУ может быть альтернативой раскроя или декоративной обработки; базовые планы не требуют такого станка.',
+  },
+  'pneumatic-fasteners': {
+    projectIds:['birdhouse','box'], lessonIds:['driver','drilling'],
+    note:'Пневмокрепёж может быть только необязательным способом закрепить тонкую обшивку; он не заменяет расчётные соединения каркаса.',
+  },
+  'corded-vs-cordless': {
+    projectIds:['shelf','table'], lessonIds:['driver','circular-saw'],
+    note:'Сверяйте возможности конкретной модели и оснастки с задачей; тип питания сам по себе не определяет мощность или точность.',
+  },
+  'tenoning-machine': { projectIds:['chair','door'], lessonIds:['mortiser','joint-tenon'] },
+  'combined-machines': { projectIds:['stool','table'], lessonIds:['jointers-planer','table-saw'] },
+  'sanding-machines': { projectIds:['table','dresser'], lessonIds:['drum-sander','random-orbit'] },
+  'hand-planer': { projectIds:['stool','table'], lessonIds:['plane','jointers-planer'] },
+  'dust-extraction': { projectIds:['table','door'], lessonIds:['random-orbit','drum-sander'] },
+  'mallet-hammer': { projectIds:['stool','box'], lessonIds:['chisels','clamps'] },
+  'files-rasps': { projectIds:['chair','armchair'], lessonIds:['wood-carving','planing'] },
+  'cabinet-scraper': { projectIds:['table','dresser'], lessonIds:['finish','sharpening'] },
+  'miter-box': { projectIds:['box','shelf'], lessonIds:['sawing','measuring-bevel'] },
+  'level-plumb': { projectIds:['wardrobe','shelf'], lessonIds:['measuring-square','measuring-rule'] },
+  'hand-tool-care': { projectIds:['stool','table'], lessonIds:['sharpening','bench'] },
+  restoration_assessment: { projectIds:['dresser','box'], lessonIds:['species-guide','finish'] },
+  restoration_disassembly_marking: { projectIds:['dresser','wardrobe'], lessonIds:['bench','clamps'] },
+  restoration_cleaning_stripping: { projectIds:['dresser','table'], lessonIds:['finish','varnish'] },
+  restoration_cracks_chips: { projectIds:['chair','stool'], lessonIds:['glue','clamps'] },
+  restoration_joints_hardware: { projectIds:['chair','table'], lessonIds:['joint-tenon','glue'] },
+  restoration_wood_loss: { projectIds:['dresser','chair'], lessonIds:['grain','chisels'] },
+  restoration_veneer: { projectIds:['dresser','wardrobe'], lessonIds:['glue','varnish'] },
+  restoration_finishes: { projectIds:['dresser','table'], lessonIds:['varnish','wax'] },
+  restoration_patina_toning: { projectIds:['dresser','table'], lessonIds:['oil','species-guide'] },
+  restoration_care_prevention: { projectIds:['shelf','table'], lessonIds:['oil','wax'] },
+};
+
+export const lessonPairIds: Record<string, string> = {
+  saw: 'sawing',
+  sawing: 'saw',
+  plane: 'planing',
+  planing: 'plane',
+  joint: 'dowel-joiner',
+  'dowel-joiner': 'joint',
+  drill: 'driver',
+  driver: 'drill',
+};
+
+export const projectLinks: Record<string, ProjectRelation> = {
+  shelf: { lessonIds:['measure','joint-butt'], toolIds:['saw','drill','driver','measuring-square','random-orbit'] },
+  box: { lessonIds:['measure','glue','joint-groove'], toolIds:['saw','drill','driver','measuring-square','random-orbit'] },
+  birdhouse: { lessonIds:['measure','joint-butt'], toolIds:['saw','drill','driver','measuring-square'] },
+  stool: { lessonIds:['measure','joint-dowels','glue'], toolIds:['saw','plane','drill','measuring-square','random-orbit'] },
+  'storage-bench': { lessonIds:['measure','joint-lap','glue'], toolIds:['saw','circular-saw','drill','driver','random-orbit'] },
+  table: { lessonIds:['measure','joint-tenon','glue','oil'], toolIds:['saw','plane','router','measuring-square','random-orbit'] },
+  bed: { lessonIds:['measure','joint-tenon','glue'], toolIds:['saw','drill','driver','measuring-square','random-orbit'] },
+  window: { lessonIds:['measure','joint-lap','joint-tenon'], toolIds:['saw','plane','router','measuring-square','measuring-gauge'] },
+  chair: { lessonIds:['measuring-bevel','joint-tenon','glue','wood-carving'], toolIds:['saw','plane','drill','router','random-orbit'] },
+  armchair: { lessonIds:['measuring-bevel','joint-tenon','glue'], toolIds:['saw','band-saw','router','drill','random-orbit'] },
+  door: { lessonIds:['measure','joint-tenon','joint-groove','wood-carving'], toolIds:['saw','plane','router','measuring-square','measuring-gauge'] },
+  dresser: { lessonIds:['measure','joint-groove','glue'], toolIds:['circular-saw','drill','driver','router','random-orbit'] },
+  wardrobe: { lessonIds:['measure','joint-groove','glue'], toolIds:['circular-saw','drill','driver','router','measuring-square'] },
+  'end-grain-board': { lessonIds:['grain','measuring-rule','glue','oil'], toolIds:['miter-saw','random-orbit'] },
+  'turned-vase': { lessonIds:['wood-lathe','measuring-caliper','oil'], toolIds:['wood-lathe'] },
+  'carved-panel': { lessonIds:['wood-carving','chisels'], toolIds:['chisels','mallet-hammer','files-rasps'] },
+};
+
+export const lessonTools: Record<string, string[]> = {
+  workshop_setup_guide:['Верстак','Освещение рабочей зоны','Пылеудаление','Средства защиты'],
+  bench:['Верстак','Струбцины'],
+  measure:['Рулетка','Угольник','Карандаш'],
+  grain:['Влагомер','Линейка'],
+  'species-guide':['Влагомер'],
+  saw:['Ручная пила','Струбцины','Угольник'],
+  plane:['Рубанок','Струбцины','Поверочная линейка'],
+  chisels:['Стамески разной ширины','Долото для гнёзд','Деревянная киянка','Средство для заточки'],
+  'dowel-joiner':['Присадочная машина или фрезер','Сверло под шканты','Ограничитель глубины','Прижимы и пылеудаление'],
+  adhesives:['Клей выбранного типа','Кисть или аппликатор','Струбцины и защитные прокладки'],
+  'epoxy-slab':['Слэб и заливочная система','Герметичная ровная форма','Мешалка и точная мерная тара','Защита по паспорту безопасности'],
+  sharpening:['Точильные камни','Направляющая-тележка','Средство для выравнивания камня','Кожаный ремень для доводки'],
+  'grinding-machines':['Сухой или мокрый точильный станок','Подходящий круг или лента','Штатная направляющая и защита глаз'],
+  'drum-sander':['Барабанный шлифовальный станок','Абразивная лента','Пылеудаление','Штангенциркуль или толщиномер'],
+  'woodwork-overview':['Разметочный инструмент','Ручная пила','Струбцины','Защита глаз'],
+  clamps:['F-образная или параллельная струбцина','Ленточная вайма','Прокладки и прижимные бруски'],
+  drill:['Дрель','Сверло по дереву','Прижим'],
+  joint:['Дрель','Кондуктор для шкантов','Струбцины'],
+  finish:['Шлифовальный брусок','Кисть'],
+  sawing:['Пила','Угольник','Струбцины'],
+  planing:['Рубанок','Поверочная линейка'],
+  drilling:['Дрель','Сверло','Ограничитель глубины','Прижим'],
+  glue:['Струбцины','Кисть для клея'],
+  drying:['Влагомер','Прокладки для штабеля'],
+  varnish:['Кисть','Шлифовальный брусок'],
+  oil:['Кисть или аппликатор по инструкции состава'],
+  wax:['Аппликатор по инструкции воска'],
+  driver:['Шуруповёрт','Подходящая бита','Прижим'],
+  jigsaw:['Электролобзик','Подходящая пилка','Струбцины'],
+  'circular-saw':['Дисковая пила','Направляющая','Прижимы'],
+  router:['Ручной фрезер','Подходящая фреза','Направляющая','Прижимы'],
+  'random-orbit':['Эксцентриковая шлифмашина','Подходящее пылеудаление'],
+  'table-saw':['Настольная пила','Штатные ограждения и толкатели'],
+  'band-saw':['Ленточная пила','Штатные ограждения'],
+  'drill-press':['Сверлильный станок','Прижим','Сверло'],
+  'jointers-planer':['Фуговальный или рейсмусовый станок','Штатные ограждения и толкатели'],
+  'joint-butt':['Пила','Дрель','Струбцины'],
+  'joint-lap':['Пила','Стамеска','Рейсмус разметочный'],
+  'joint-dowels':['Дрель','Кондуктор для шкантов','Струбцины'],
+  'joint-groove':['Разметочный рейсмус','Ручной инструмент или фрезер по плану'],
+  'joint-tenon':['Пила','Стамеска','Разметочный рейсмус','Струбцины'],
+  'joint-finger':['Пила','Стамеска','Струбцины'],
+  'joint-dovetail':['Малка','Разметочный нож','Обушковая пила','Стамеска'],
+  'measuring-rule':['Рулетка','Металлическая линейка'],
+  'measuring-square':['Столярный угольник','Карандаш'],
+  'measuring-bevel':['Малка','Транспортир','Карандаш'],
+  'measuring-gauge':['Разметочный рейсмус'],
+  'measuring-knife':['Разметочный нож','Угольник','Струбцины'],
+  'measuring-caliper':['Штангенциркуль'],
+  'wood-lathe':['Токарный станок','Штатная оснастка','Подходящий резец'],
+  'miter-saw':['Торцовочная пила','Штатный прижим','Боковые опоры'],
+  'scroll-saw':['Лобзиковый станок','Подходящая пилка'],
+  mortiser:['Долбёжный станок','Штатный прижим','Долото со сверлом'],
+  'cnc-machines':['Станок с ЧПУ подходящего типа','CAD/CAM-модель и проверенная траектория','Надёжные прижимы и подходящее пылеудаление','Очный инструктаж и руководство станка'],
+  'pneumatic-fasteners':['Пневмонейлер','Пневматический скобозабиватель','Компрессор и шланг','Защитные очки','Пробный обрезок'],
+  'corded-vs-cordless':['Сетевой электроинструмент','Аккумуляторный электроинструмент','Совместимая батарея и зарядное устройство','Исправный удлинитель при необходимости'],
+  'wood-carving':['Нож-косяк','Прямая резчицкая стамеска','Желобчатые и V-образные резцы','Деревянная киянка','Камни для заточки'],
+  'tenoning-machine':['Шипорезный станок','Штатные ограждения и прижимы','Пробные обрезки'],
+  'combined-machines':['Комбинированный станок','Оснастка для выбранного режима','Штатные прижимы и ограждения'],
+  'sanding-machines':['Барабанный шлифовальный станок','Тарельчато-ленточный станок','Кантовальный шлифовальный станок','Подходящее пылеудаление'],
+  'hand-planer':['Ручной электрорубанок','Исправные ножи и защитный кожух','Струбцины'],
+  'dust-extraction':['Стружкоотсос или мобильный экстрактор','Подходящий фильтр','Совместимые патрубки и шланги'],
+  'mallet-hammer':['Деревянная или резиновая киянка','Молоток подходящей массы','Защитные очки'],
+  'files-rasps':['Рашпиль и напильник с рукоятью','Надфиль нужной формы','Щётка для очистки насечки'],
+  'cabinet-scraper':['Карточный скребок или цикля','Стальной нагель','Плоский абразив и пробный обрезок'],
+  'miter-box':['Стусло подходящей ширины','Ручная пила с мелким зубом','Струбцина и угольник'],
+  'level-plumb':['Пузырьковый или электронный уровень','Отвес','Ровная контрольная поверхность'],
+  'hand-tool-care':['Мягкая щётка и ткань','Чехлы для режущих кромок','Средство защиты стали по инструкции'],
+  restoration_assessment:['Фонарик','Лупа','Фотоаппарат','Перчатки и защита дыхания по условиям'],
+  restoration_disassembly_marking:['Фотоаппарат','Подписанные пакеты и контейнеры','Мягкие подкладки и ручной инструмент'],
+  restoration_cleaning_stripping:['Мягкая щётка и фильтрующий пылесос','Совместимое средство для очистки','СИЗ согласно маркировке продукта'],
+  restoration_cracks_chips:['Совместимый клей','Струбцины с прокладками','Вставка из подходящей древесины'],
+  restoration_joints_hardware:['Стамеска и дрель с ограничителем','Шканты или вставки из дерева','Струбцины и совместимый клей'],
+  restoration_wood_loss:['Шаблон','Обрезок подходящей породы','Стамеска, пила и клей'],
+  restoration_veneer:['Совместимый клей и дозатор','Ровная прокладка и груз','Запасной шпон и острый нож'],
+  restoration_finishes:['Пробные образцы','Совместимый финиш','Кисть или тампон и средства защиты'],
+  restoration_patina_toning:['Тонирующий состав после пробы','Пробные обрезки','Кисть или тампон и перчатки'],
+  restoration_care_prevention:['Мягкая ткань и щётка','Совместимое средство ухода','Подкладки под ножки'],
+};
+
+export function resolveLinks(
+  relation: LessonRelation | ProjectRelation,
+  lessons: LessonLabel[],
+  projects: ProjectLabel[],
+): MaterialLink[] {
+  const result: MaterialLink[] = [];
+  if ('projectIds' in relation) for (const id of relation.projectIds) {
+    const project = projects.find(p => p.id === id);
+    if (!project) throw new Error(`Unknown related project: ${id}`);
+    result.push({kind:'project',id,label:project.name,href:`/projects/${id}`,group:'Проекты'});
+  }
+  const tools = 'toolIds' in relation ? relation.toolIds : [];
+  for (const id of [...new Set([...relation.lessonIds, ...tools])]) {
+    const lesson = lessons.find(l => l.id === id);
+    if (!lesson) throw new Error(`Unknown related lesson: ${id}`);
+    result.push({kind:'lesson',id,label:lesson.title,href:`/lessons/${id}`,group:tools.includes(id) ? 'Инструменты' : 'Уроки'});
+  }
+  return result;
+}

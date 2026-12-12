@@ -1,0 +1,21 @@
+.project-material-calculators { margin:16px 0 22px; padding:0 15px; border:1px solid #d9d5ca; border-radius:11px; background:#f7f5ef; }
+.project-material-calculators > summary { padding:14px 0; color:#3e5945; font-size:13px; font-weight:600; cursor:pointer; }
+.project-material-calculator-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; padding:0 0 15px; }
+.material-calculator-card { min-width:0; padding:14px; border:1px solid #e0ddd3; border-radius:9px; background:#fffdf8; }
+.material-calculator-card h4 { margin:0 0 5px; color:#405543; font:500 16px var(--app-font-serif, Georgia, serif); }
+.material-calculator-card > p { margin:0 0 10px; color:#687066; font-size:11px; line-height:1.5; }
+.material-calculator-fields { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:7px; }
+.material-calculator-fields-two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.material-calculator-field { display:grid; gap:4px; min-width:0; color:#53604f; font-size:10px; line-height:1.35; }
+.material-calculator-field small { color:#7e8178; font-size:9px; }
+.material-calculator-field input { width:100%; min-height:36px; padding:6px 8px; border:1px solid #d1d1c7; border-radius:6px; background:#fff; color:#354b3c; font:inherit; font-size:12px; }
+.material-calculator-field input:focus-visible { outline:2px solid var(--sage-focus); outline-offset:2px; }
+.material-calculator-result { min-height:37px; margin:10px 0 0 !important; padding:8px; border-radius:6px; background:#eef3ed; color:#405543 !important; font-size:11px !important; line-height:1.45 !important; }
+.material-calculator-result p { margin:0; }
+.material-calculator-caution { margin:8px 0 0 !important; color:#77654e !important; font-size:10px !important; line-height:1.5 !important; }
+@media (max-width:700px) {
+  .project-material-calculator-grid { grid-template-columns:minmax(0,1fr); }
+}
+@media print {
+  body.printing-project .project-material-calculators { display:none !important; }
+}

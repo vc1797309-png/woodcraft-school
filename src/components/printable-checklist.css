@@ -1,0 +1,61 @@
+.checklist-print-button {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.print-checklist-sheet { display: none; }
+
+@media print {
+  @page { size: A4 portrait; margin: 15mm; }
+  body.printing-checklist > #root { display: none !important; }
+  body.printing-checklist > .print-checklist-sheet {
+    display: block !important;
+    position: fixed;
+    inset: 0;
+    width: auto;
+    min-height: 0;
+    padding: 0;
+    color: #111 !important;
+    background: #fff !important;
+    font: 12pt/1.45 Arial, sans-serif;
+  }
+  body.printing-checklist .print-checklist-sheet h1 {
+    margin: 0 0 18mm;
+    color: #111 !important;
+    font: 600 20pt/1.2 Arial, sans-serif;
+  }
+  body.printing-checklist .print-checklist-sheet ul {
+    display: grid;
+    gap: 8mm;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  body.printing-checklist .print-checklist-sheet li {
+    display: flex;
+    align-items: flex-start;
+    gap: 4mm;
+    margin: 0;
+    break-inside: avoid;
+  }
+  body.printing-checklist .print-checklist-box {
+    display: inline-block;
+    flex: 0 0 5mm;
+    width: 5mm;
+    height: 5mm;
+    margin-top: 1mm;
+    border: .35mm solid #111;
+  }
+  body.printing-checklist .print-checklist-signature {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12mm;
+    margin-top: 24mm;
+    padding-top: 5mm;
+    border-top: .25mm solid #777;
+    color: #111 !important;
+    font-size: 10pt;
+  }
+}

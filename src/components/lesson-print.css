@@ -1,0 +1,57 @@
+.lesson-print-button { display:inline-flex; min-height:40px; align-items:center; gap:8px; margin-top:12px; }
+
+@media print {
+  @page { size:A4 portrait; margin:15mm; }
+  body.printing-lesson { color:#111!important; background:#fff!important; }
+  body.printing-lesson .noise,
+  body.printing-lesson .material-topbar,
+  body.printing-lesson .material-footer,
+  body.printing-lesson .lesson-print-button,
+  body.printing-lesson .checklist-print-button,
+  body.printing-lesson .material-progress-button,
+  body.printing-lesson .lesson-study-tools,
+  body.printing-lesson .lesson-cross-references,
+  body.printing-lesson .related-materials,
+  body.printing-lesson .material-footer,
+  body.printing-lesson .modal-close,
+  body.printing-lesson .lesson-modal .modal-meta + h2 ~ button { display:none!important; }
+
+  body.printing-lesson .app-shell:not(.material-page) > :not(.modal-backdrop):not(.noise) { display:none!important; }
+  body.printing-lesson .material-page-main { width:auto!important; max-width:none!important; margin:0!important; padding:0!important; }
+  body.printing-lesson .material-page .material-article { max-width:none!important; margin:0!important; }
+  body.printing-lesson .material-article-head { padding:0 0 6mm!important; border-color:#999!important; }
+  body.printing-lesson .material-article h1,
+  body.printing-lesson .lesson-modal h2 { margin:0 0 4mm!important; color:#111!important; font-size:24pt!important; line-height:1.15!important; }
+  body.printing-lesson .material-lead,
+  body.printing-lesson .material-time,
+  body.printing-lesson .material-copy,
+  body.printing-lesson .lesson-modal,
+  body.printing-lesson .lesson-modal p,
+  body.printing-lesson .lesson-modal li { color:#111!important; }
+  body.printing-lesson .material-copy,
+  body.printing-lesson .lesson-modal { font-size:10.5pt!important; line-height:1.5!important; }
+  body.printing-lesson .material-copy h2,
+  body.printing-lesson .lesson-modal h3 { margin:7mm 0 2mm!important; color:#111!important; font-size:15pt!important; }
+  body.printing-lesson .material-copy h3,
+  body.printing-lesson .lesson-modal h4 { margin:5mm 0 2mm!important; color:#111!important; font-size:12pt!important; }
+  body.printing-lesson .material-copy a,
+  body.printing-lesson .lesson-modal a { color:#111!important; text-decoration:underline!important; }
+  body.printing-lesson .material-copy img,
+  body.printing-lesson .lesson-modal img,
+  body.printing-lesson .material-copy svg,
+  body.printing-lesson .lesson-modal svg { max-width:100%!important; max-height:100mm; filter:grayscale(1); }
+  body.printing-lesson .material-safety,
+  body.printing-lesson .safety-inline,
+  body.printing-lesson .lesson-mistakes,
+  body.printing-lesson .lesson-takeaways { color:#111!important; background:#fff!important; border-color:#777!important; }
+  body.printing-lesson .material-page .related-materials,
+  body.printing-lesson .material-page .material-progress-button { display:none!important; }
+  body.printing-lesson .modal-backdrop { position:static!important; display:block!important; overflow:visible!important; padding:0!important; background:#fff!important; }
+  body.printing-lesson .lesson-modal { width:100%!important; max-width:none!important; max-height:none!important; overflow:visible!important; margin:0!important; padding:0!important; border:0!important; border-radius:0!important; box-shadow:none!important; background:#fff!important; }
+  body.printing-lesson details:not([open]) > :not(summary) { display:block!important; }
+  body.printing-lesson .workshop-guide-accordion:not([open]) > .workshop-guide-accordion-content { display:block!important; }
+  body.printing-lesson .lesson-steps li,
+  body.printing-lesson .lesson-topic-overview,
+  body.printing-lesson .lesson-history,
+  body.printing-lesson .workshop-guide-section { break-inside:avoid; }
+}

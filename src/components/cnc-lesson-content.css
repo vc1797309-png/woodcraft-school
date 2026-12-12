@@ -1,0 +1,29 @@
+.cnc-lesson-content { display:grid; gap:24px; margin:26px 0; color:#4f584f; }
+.cnc-lesson-content h3 { display:flex; align-items:center; gap:9px; margin:0 0 12px; color:#263f34; font:600 21px/1.25 var(--app-font-serif); }
+.cnc-lesson-content h4 { margin:0; color:#293f34; font:600 15px/1.35 var(--app-font-sans); }
+.cnc-lesson-content p { margin:0; font-size:14px; line-height:1.75; }
+.cnc-types-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.cnc-type-card,.cnc-list-card { min-width:0; padding:17px; border:1px solid #d9d5c9; border-radius:12px; background:#f7f5ee; }
+.cnc-type-heading { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+.cnc-type-icon { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; border:1px solid #c9d2c8; border-radius:50%; color:#345e49; background:#e8ece5; }
+.cnc-type-card p { font-size:13px; }
+.cnc-type-card .cnc-best-for { margin-top:10px; color:#4f6655; font-size:12px; }
+.cnc-applications { padding:16px 18px; border-left:2px solid var(--sage-accent); background:#eeece2; }
+.cnc-applications p { max-width:850px; }
+.cnc-pros-cons { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.cnc-list-card h3 { font-size:19px; }
+.cnc-list-card ul,.cnc-safety ul { display:grid; gap:11px; margin:0; padding:0; list-style:none; }
+.cnc-list-card li { display:grid; grid-template-columns:15px minmax(0,1fr); gap:9px; align-items:start; font-size:12px; line-height:1.7; }
+.cnc-pros li > svg { margin-top:3px; color:#58765e; }
+.cnc-cons li > svg { margin-top:3px; color:#a06e4b; }
+.cnc-safety { padding:17px 19px; border:1px solid #d6d1c4; border-radius:12px; background:#f0ede4; }
+.cnc-safety h3 { font-size:19px; }
+.cnc-safety h3 svg { color:#3f6552; }
+.cnc-safety li { position:relative; padding-left:19px; font-size:12px; line-height:1.7; }
+.cnc-safety li::before { position:absolute; left:1px; top:.55em; width:7px; height:7px; border:1px solid #8b765e; border-radius:2px; content:""; }
+@media (max-width:760px) {
+  .cnc-lesson-content { gap:20px; margin:22px 0; }
+  .cnc-types-grid,.cnc-pros-cons { grid-template-columns:minmax(0,1fr); }
+  .cnc-type-card,.cnc-list-card { padding:15px; }
+  .cnc-lesson-content h3 { font-size:19px; }
+}

@@ -1,0 +1,41 @@
+.offcut-exercises { scroll-margin-top: 92px; }
+.offcut-exercises-head { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:18px; }
+.offcut-exercises-head > div:first-child { max-width:75ch; }
+.offcut-exercises-head h2 { margin:5px 0 8px; color:var(--forest-ink); font:500 26px/1.15 var(--app-font-serif, Georgia, serif); }
+.offcut-exercises-head p { margin:0; color:#687066; font-size:14px; line-height:1.65; }
+.offcut-exercises-progress { flex:none; display:grid; gap:2px; padding:12px 15px; border:1px solid #cad7c9; border-radius:10px; background:#eef3ed; color:#586956; text-align:right; }
+.offcut-exercises-progress strong { color:var(--forest-mid); font:500 19px var(--app-font-serif, Georgia, serif); }
+.offcut-exercises-progress span { font-size:11px; }
+.offcut-exercises-filter { display:grid; grid-template-columns:auto minmax(180px,260px) 1fr; align-items:center; gap:10px; margin:0 0 15px; padding:12px 14px; border:1px solid #dedbd0; border-radius:10px; background:#f7f5ef; color:#566252; font-size:12px; }
+.offcut-exercises-filter label { font-weight:600; }
+.offcut-exercises-filter select { min-height:39px; padding:7px 10px; border:1px solid #cbcbbf; border-radius:7px; background:#fffdf8; color:#34483a; font:inherit; }
+.offcut-exercises-filter select:focus-visible { outline:2px solid var(--sage-focus); outline-offset:2px; }
+.offcut-exercises-filter > span { justify-self:end; color:#77796f; }
+.offcut-exercise-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.offcut-exercise-card { min-width:0; display:flex; flex-direction:column; padding:17px; border:1px solid #d9d5ca; border-radius:12px; background:#fbfaf6; scroll-margin-top:100px; }
+.offcut-exercise-card.is-complete { border-color:#a8c0a8; background:#f0f5ef; }
+.offcut-exercise-card-head { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.offcut-exercise-number { color:#71806e; font:11px var(--app-font-mono, monospace); }
+.offcut-exercise-stage { padding:4px 8px; border:1px solid #d7d4c9; border-radius:99px; color:#5e6c5d; font-size:10px; }
+.offcut-exercise-card h3 { margin:12px 0 6px; color:var(--forest-ink); font:500 19px/1.25 var(--app-font-serif, Georgia, serif); }
+.offcut-exercise-card > p { margin:0 0 14px; color:#606b60; font-size:13px; line-height:1.6; }
+.offcut-exercise-tools { display:grid; gap:4px; margin:0 0 12px; color:#55604f; font-size:12px; line-height:1.5; }
+.offcut-exercise-tools strong,.offcut-exercise-criteria strong { color:#465743; font-size:11px; }
+.offcut-exercise-criteria { flex:1; padding:10px 11px; border-left:3px solid #92a68d; background:#f1f2ec; }
+.offcut-exercise-criteria p { margin:4px 0 0; color:#586256; font-size:12px; line-height:1.55; }
+.offcut-exercise-check { display:flex; align-items:center; gap:9px; min-height:44px; margin-top:11px; color:#405543; font-size:12px; font-weight:600; cursor:pointer; }
+.offcut-exercise-check input { position:absolute; width:1px; height:1px; opacity:0; }
+.offcut-exercise-check-icon { display:grid; place-items:center; width:20px; height:20px; flex:none; border:1px solid #aab4a4; border-radius:5px; background:#fffdf8; color:#fff; }
+.offcut-exercise-check input:checked + .offcut-exercise-check-icon { border-color:var(--forest-mid); background:var(--forest-mid); }
+.offcut-exercise-check input:focus-visible + .offcut-exercise-check-icon { outline:2px solid var(--sage-focus); outline-offset:3px; }
+@media (max-width:700px) {
+  .offcut-exercises-head { align-items:flex-start; flex-direction:column; gap:12px; }
+  .offcut-exercises-progress { grid-template-columns:auto 1fr; align-items:baseline; width:100%; text-align:left; }
+  .offcut-exercise-grid { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:480px) {
+  .offcut-exercises-filter { grid-template-columns:1fr auto; }
+  .offcut-exercises-filter label { grid-column:1/-1; }
+  .offcut-exercises-filter select { min-width:0; width:100%; }
+  .offcut-exercises-filter > span { grid-column:2; grid-row:2; }
+}

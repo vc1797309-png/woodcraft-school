@@ -1,0 +1,18 @@
+.related-materials { border-top:1px solid #cfc8b8; margin-top:24px; padding-top:18px; }
+.related-materials h3 { margin:0 0 12px; }
+.related-materials h4 { font:600 13px var(--app-font-sans); margin:14px 0 5px; color:var(--forest-mid); }
+.related-materials ul { margin:0; padding-left:20px; }
+.related-materials a,.material-breadcrumbs a,.wood-project-links a { color:var(--forest-mid); text-underline-offset:3px; }
+.related-materials a { display:inline-block; padding-block:6px; }
+.related-materials .related-note { font-size:13px; line-height:1.7; color:#646d61; }
+.material-breadcrumbs { padding-right:32px; margin:0 0 14px; font-size:12px; line-height:1.6; }
+.material-breadcrumbs ol { display:flex; flex-wrap:wrap; gap:4px 8px; list-style:none; padding:0; margin:0; }
+.material-breadcrumbs li + li::before { content:'→'; margin-right:8px; color:#85877a; }
+.material-breadcrumbs a { display:inline-block; padding-block:6px; }
+.wood-project-links { border-top:1px solid #d5cfc2; margin-top:14px; padding-top:12px; }
+.wood-project-links h4 { font:600 12px var(--app-font-sans); margin:0 0 6px; }
+.wood-project-links a { display:block; padding-block:7px; font-size:12px; }
+.wood-project-links p { font-size:12px; line-height:1.7; }
+@media (max-width:680px) {
+  .related-materials a,.wood-project-links a,.material-breadcrumbs a { min-height:44px; padding-block:12px; }
+}

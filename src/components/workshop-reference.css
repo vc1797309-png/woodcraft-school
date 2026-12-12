@@ -1,0 +1,82 @@
+.wr-root { background:#efebe0; }
+.wr-toc { padding-bottom:20px; }
+.wr-toc .section-head { margin-bottom:18px; }
+.wr-toc-title { font:500 clamp(26px,3vw,38px)/1.1 var(--app-font-serif); letter-spacing:-.03em; margin:10px 0 0; color:#283b33; }
+.wr-toc ol { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.wr-toc a { display:flex; flex-direction:column; gap:8px; min-height:44px; padding:16px; border:1px solid #d0cbbc; background:#f3f0e6; color:var(--forest-ink); text-decoration:none; font:500 18px/1.2 var(--app-font-serif); transition:transform .2s,border-color .2s; }
+.wr-toc a span { font:10px var(--app-font-mono); color:#a2593e; }
+.wr-toc a:hover { transform:translateY(-2px); border-color:#a9583d; }
+.wr-section { scroll-margin-top:80px; }
+.wr-alt { background:#e5e1d6; max-width:none; }
+.wr-alt > * { max-width:calc(1440px - 10.4vw); margin-inline:auto; }
+.wr-grid { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr); gap:42px; align-items:start; }
+.wr-articles { display:grid; gap:12px; min-width:0; }
+.wr-article { padding:22px 24px; background:#f3f0e6; border:1px solid #d5cfc2; color:#4c5b50; font-size:14px; line-height:1.8; }
+.wr-article-head { display:flex; justify-content:space-between; align-items:flex-start; gap:14px; }
+.wr-article h3 { margin:0; font:500 22px/1.2 var(--app-font-serif); color:var(--forest-ink); }
+.wr-article .level-badge { font-size:11px; }
+.wr-article p { margin:12px 0 0; max-width:75ch; }
+.wr-article ul { list-style:disc; padding-left:20px; margin:12px 0 0; }
+.wr-article li + li { margin-top:6px; }
+.wr-aside { position:sticky; top:24px; display:grid; gap:14px; }
+.wr-figure { margin:0; }
+.wr-figure img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; background:var(--pencil-paper, #f2efe6); border:1px solid #cfc8b8; }
+.wr-figure figcaption { margin-top:7px; font:11px/1.5 var(--app-font-mono); color:#6a6f63; }
+.wr-warning { margin:0; padding:14px 16px; background:#e5ddca; border-left:3px solid #b76242; color:#5a6156; font-size:12px; line-height:1.7; }
+.wr-warning strong { color:#97513b; }
+.wr-links span { font:10px var(--app-font-mono); text-transform:uppercase; letter-spacing:.12em; color:#6b7469; }
+.wr-links ul { list-style:none; padding:0; margin:8px 0 0; }
+.wr-links a { display:flex; align-items:center; min-height:44px; border-bottom:1px solid #d5cfc2; color:var(--forest-mid); font-size:13px; text-decoration:underline; text-underline-offset:3px; }
+.wr-links a:hover { color:#a9583d; }
+.wr-sketch { margin:0; padding:20px; background:#f6f3ea; border:1px solid #c9c2b1; }
+.wr-sketch svg { width:100%; height:auto; display:block; }
+.wr-part rect { fill:#e8dcc3; stroke:var(--forest-mid); stroke-width:1.5; }
+.wr-grain line { stroke:#a9583d; stroke-width:1; stroke-dasharray:4 3; }
+.wr-dim line { stroke:#5c655b; stroke-width:.8; }
+.wr-dim text, .wr-label { font:11px var(--app-font-mono); fill:#34443a; text-anchor:middle; }
+.wr-dim .wr-dim-l { text-anchor:end; }
+.wr-dim .wr-dim-v { text-anchor:start; }
+.wr-label { fill:#6b7469; font-size:10px; }
+.wr-sketch figcaption p { font-size:12px; line-height:1.7; color:#5f6c60; margin:10px 0 0; }
+.wr-cut { width:100%; border-collapse:collapse; font-size:12px; color:#4c5b50; margin-top:12px; }
+.wr-cut caption { text-align:left; font:10px var(--app-font-mono); text-transform:uppercase; letter-spacing:.1em; color:#6b7469; padding-bottom:6px; }
+.wr-cut th, .wr-cut td { border:1px solid #cbc6ba; padding:7px 10px; text-align:left; }
+.wr-cut thead { background:#ddd9cc; }
+.wr-picks-title { margin:10px 0 0; font:500 clamp(28px,3.4vw,44px)/1.05 var(--app-font-serif); letter-spacing:-.04em; color:#283b33; }
+.wr-picks .section-intro a { color:var(--forest-mid); }
+.wr-picks-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.wr-pick { padding:18px 20px; background:#f3f0e6; border-top:2px solid var(--sage-accent); }
+.wr-pick:nth-child(3n+2) { border-color:#bd6746; }
+.wr-pick:nth-child(3n) { border-color:#a8956c; }
+.wr-pick h3 { margin:0; font:500 20px var(--app-font-serif); color:var(--forest-ink); }
+.wr-pick p { margin:8px 0 0; font-size:12px; line-height:1.7; color:#5f6c60; }
+.wr-pick .wr-pick-mat { color:var(--forest-mid); font-weight:600; }
+.wr-pick-check b { color:#97513b; }
+.wr-feedback { scroll-margin-top:80px; }
+.wr-feedback-grid { display:grid; grid-template-columns:1.3fr .7fr; gap:40px; align-items:start; }
+.wr-form { display:grid; gap:8px; padding:24px; background:#f3f0e6; border:1px solid #d5cfc2; }
+.wr-form label { font:600 13px var(--app-font-sans); color:var(--forest-ink); margin-top:8px; }
+.wr-form label small { font-weight:400; color:#6b7469; }
+.wr-form input, .wr-form textarea { font:inherit; font-size:14px; padding:11px 13px; min-height:44px; border:1px solid #a7ab9e; background:#fbf9f3; color:#283b33; border-radius:4px; }
+.wr-form textarea { resize:vertical; }
+.wr-form input:focus-visible, .wr-form textarea:focus-visible { outline:3px solid #a9583d; outline-offset:1px; }
+.wr-form .button-primary { justify-self:start; margin-top:12px; border:0; }
+.wr-form-error { margin:4px 0 0; color:#97321f; font-size:13px; }
+.wr-contact { display:grid; gap:10px; justify-items:start; font-size:13px; color:#5f6c60; }
+.wr-contact p { margin:0; }
+.wr-address { font:500 20px var(--app-font-mono); color:var(--forest-mid); overflow-wrap:anywhere; min-height:44px; display:inline-flex; align-items:center; }
+.wr-status { min-height:3em; line-height:1.7; color:#34443a; }
+@media (max-width:900px) {
+  .wr-toc ol, .wr-picks-list { grid-template-columns:1fr 1fr; }
+  .wr-grid, .wr-feedback-grid { grid-template-columns:1fr; gap:24px; }
+  .wr-aside { position:static; }
+}
+@media (max-width:680px) {
+  .wr-toc ol, .wr-picks-list { grid-template-columns:1fr; }
+  .wr-article { padding:18px 16px; }
+  .wr-article-head { flex-direction:column; gap:8px; }
+  .wr-sketch { padding:12px; }
+  .wr-form { padding:16px; }
+  .wr-form input, .wr-form textarea { font-size:16px; }
+  .wr-alt > * { max-width:none; }
+}

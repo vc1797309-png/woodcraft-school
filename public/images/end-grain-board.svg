@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Торцевая разделочная доска из дуба и клёна</title>
+  <desc id="desc">Изометрический карандашный эскиз доски с шахматной раскладкой торцевых блоков и размерными линиями 400, 300 и 30 миллиметров.</desc>
+  <defs>
+    <pattern id="paper" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 8h36M0 27h36" stroke="#9a978d" stroke-width=".55" opacity=".11"/>
+      <circle cx="8" cy="18" r=".8" fill="#77736b" opacity=".14"/>
+      <circle cx="29" cy="4" r=".65" fill="#77736b" opacity=".12"/>
+    </pattern>
+    <pattern id="checker" width="56" height="52" patternUnits="userSpaceOnUse">
+      <rect width="28" height="26" fill="#a29b8c" opacity=".38"/>
+      <rect x="28" y="26" width="28" height="26" fill="#a29b8c" opacity=".38"/>
+      <path d="M4 5c5-3 12-3 19 0M31 31c5-3 12-3 19 0" fill="none" stroke="#57564f" stroke-width="1" opacity=".42"/>
+      <path d="M4 10c6-2 13-2 20 1M31 36c6-2 13-2 20 1" fill="none" stroke="#57564f" stroke-width=".8" opacity=".27"/>
+    </pattern>
+    <clipPath id="top">
+      <rect width="448" height="312" rx="5"/>
+    </clipPath>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse">
+      <path d="M0 0 8 4 0 8" fill="none" stroke="#56544d" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="800" fill="#f7f5ef"/>
+  <rect width="1200" height="800" fill="url(#paper)"/>
+  <g fill="none" stroke="#44443e" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M186 212 772 360 975 530 389 382Z" fill="#e8e4d8" stroke-width="4"/>
+    <path d="M389 382 975 530 975 607 389 459Z" fill="#c8c3b7" stroke-width="4"/>
+    <path d="M772 360 975 530 975 607 772 438Z" fill="#b9b4a8" stroke-width="4"/>
+    <g transform="matrix(1.3 .33 .65 .55 186 212)" clip-path="url(#top)">
+      <rect width="448" height="312" fill="url(#checker)"/>
+      <path d="M28 0v312M56 0v312M84 0v312M112 0v312M140 0v312M168 0v312M196 0v312M224 0v312M252 0v312M280 0v312M308 0v312M336 0v312M364 0v312M392 0v312M420 0v312M0 26h448M0 52h448M0 78h448M0 104h448M0 130h448M0 156h448M0 182h448M0 208h448M0 234h448M0 260h448M0 286h448" stroke="#4d4c46" stroke-width="1.2" opacity=".7"/>
+    </g>
+    <path d="M186 212 772 360M389 382 975 530" stroke-width="2" opacity=".85"/>
+    <path d="M402 395c56 10 98 28 140 42M616 449c45 11 88 26 129 40M795 495c50 12 101 26 151 37" stroke-width="1.1" opacity=".48"/>
+    <path d="M216 221c48-12 90-9 128 3M220 227c43-8 72-6 108 4M780 368c42-9 79-7 112 5M785 375c32-5 62-4 93 4" stroke-width="1.15" opacity=".48"/>
+    <path d="M390 469 977 617M980 537v70M394 389v73" stroke-width="1.2" opacity=".55"/>
+    <path d="M210 236 368 276M191 251 372 297M809 376 929 408M821 394 942 426" stroke-width="1.1" opacity=".38"/>
+  </g>
+  <g fill="none" stroke="#56544d" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)">
+    <path d="M186 672 772 672"/>
+    <path d="M1032 530 1032 607"/>
+    <path d="M156 180 356 130"/>
+  </g>
+  <g fill="#4d4b44" font-family="Georgia,serif">
+    <text x="478" y="706" font-size="26" text-anchor="middle">400 мм</text>
+    <text x="1066" y="575" font-size="24" transform="rotate(-90 1066 575)" text-anchor="middle">30 мм</text>
+    <text x="214" y="127" font-size="25">300 мм</text>
+    <text x="747" y="678" font-size="17" font-family="monospace">ДУБ / КЛЁН · РАСКЛАДКА 16 × 12</text>
+  </g>
+  <g fill="none" stroke="#58564f" stroke-width="1.5" opacity=".65">
+    <path d="M124 744c88-17 169-15 246 2M128 751c75-11 161-8 237 7"/>
+    <path d="M834 714c54-22 108-26 164-16M835 722c48-16 99-20 146-11"/>
+    <path d="M1040 188c16 7 28 19 36 35M1045 179c25 10 42 28 52 52"/>
+  </g>
+</svg>

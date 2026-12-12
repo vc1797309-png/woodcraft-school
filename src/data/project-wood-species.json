@@ -1,0 +1,18 @@
+{
+  "shelf": ["pine"],
+  "box": ["pine", "birch"],
+  "birdhouse": ["pine"],
+  "stool": ["birch"],
+  "storage-bench": ["birch"],
+  "table": ["ash", "birch"],
+  "bed": ["pine", "birch"],
+  "window": ["pine"],
+  "chair": ["beech", "ash"],
+  "armchair": ["oak", "ash"],
+  "door": ["pine", "alder"],
+  "dresser": ["birch"],
+  "wardrobe": ["birch"],
+  "end-grain-board": ["oak", "maple"],
+  "turned-vase": ["birch", "ash"],
+  "carved-panel": ["linden"]
+}

@@ -1,0 +1,14 @@
+.progress-backup { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:12px 18px; margin-top:17px; padding:16px 18px; border:1px solid #dedbd0; border-radius:12px; background:#f7f5ef; }
+.progress-backup h4 { margin:0 0 4px; color:var(--forest-ink); font:500 16px/1.3 var(--app-font-serif, Georgia, serif); }
+.progress-backup p { margin:0; color:#6e736a; font-size:12px; line-height:1.5; }
+.progress-backup-actions { display:flex; flex-wrap:wrap; gap:8px; }
+.progress-backup-actions button { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:39px; padding:8px 12px; border:1px solid #d1d5c9; border-radius:8px; background:#fffdf8; color:#3e5a47; cursor:pointer; font:inherit; font-size:12px; }
+.progress-backup-actions button:hover { background:#eef1e8; }
+.progress-backup-actions button:focus-visible { outline:2px solid var(--sage-focus); outline-offset:2px; }
+.progress-backup-file { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; clip-path:inset(50%); }
+.progress-backup .progress-backup-status { grid-column:1 / -1; min-height:1.2em; color:#52664e; }
+@media (max-width:650px) {
+  .progress-backup { grid-template-columns:1fr; padding:14px; }
+  .progress-backup-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .progress-backup-actions button { padding:8px 6px; }
+}

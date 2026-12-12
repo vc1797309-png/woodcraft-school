@@ -1,0 +1,2 @@
+.wood-species-inline-link { color:var(--forest-mid); text-decoration:underline; text-decoration-color:#9eae9d; text-underline-offset:3px; }
+.wood-species-inline-link:hover { color:#a9583d; text-decoration-color:currentColor; }

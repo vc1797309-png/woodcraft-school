@@ -1,0 +1,306 @@
+.safety-infographic {
+  --safety-ink: #283b33;
+  --safety-green: var(--forest-mid);
+  --safety-muted: #687368;
+  --safety-paper: #f1eee4;
+  --safety-line: #d5cfc2;
+  --safety-rust: #a9583d;
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse at 78% 0%, rgba(216, 222, 210, .55), transparent 35rem),
+    var(--safety-paper);
+  color: var(--safety-ink);
+}
+
+.safety-infographic-header {
+  width: min(100% - 40px, 1120px);
+  min-height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--safety-line);
+}
+
+.safety-infographic-brand,
+.safety-infographic-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--safety-green);
+  text-decoration: none;
+}
+
+.safety-infographic-brand {
+  font: 600 18px var(--app-font-serif, Georgia, serif);
+}
+
+.safety-infographic-mark {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--sage-accent);
+  border-radius: 50%;
+  font: 14px var(--app-font-serif, Georgia, serif);
+}
+
+.safety-infographic-back {
+  min-height: 44px;
+  font-size: 12px;
+}
+
+.safety-infographic-back:hover,
+.safety-infographic-brand:hover {
+  color: var(--safety-rust);
+}
+
+.safety-infographic-main {
+  width: min(100% - 40px, 1000px);
+  margin: 0 auto;
+  padding: 58px 0 76px;
+}
+
+.safety-infographic-kicker,
+.safety-infographic-label {
+  color: var(--safety-rust);
+  font: 10px var(--app-font-mono, monospace);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.safety-infographic-kicker {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.safety-infographic-kicker span {
+  color: #a99e87;
+}
+
+.safety-infographic h1 {
+  max-width: 780px;
+  margin: 18px 0 14px;
+  color: #243a31;
+  font: 500 clamp(38px, 7vw, 70px)/1.02 var(--app-font-serif, Georgia, serif);
+  letter-spacing: -.045em;
+}
+
+.safety-infographic-lead {
+  max-width: 570px;
+  margin: 0;
+  color: var(--safety-muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.safety-infographic-sketch {
+  max-width: 920px;
+  margin: 28px 0 0;
+  padding: 10px;
+  border: 1px solid var(--safety-line);
+  background: var(--pencil-paper, #f2efe6);
+}
+
+.safety-infographic-sketch img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.safety-infographic-sketch figcaption {
+  padding: 8px 4px 1px;
+  color: var(--safety-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.safety-infographic-steps {
+  display: grid;
+  margin-top: 40px;
+  border-top: 1px solid var(--safety-line);
+}
+
+.safety-infographic-step {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 21px;
+  padding: 25px 0 27px;
+  border-bottom: 1px solid var(--safety-line);
+}
+
+.safety-infographic-illustration {
+  position: relative;
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #a6b09f;
+  border-radius: 50%;
+  color: var(--safety-green);
+  background: rgba(223, 228, 216, .45);
+}
+
+.safety-infographic-index {
+  position: absolute;
+  right: -5px;
+  bottom: -4px;
+  display: grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--safety-paper);
+  color: var(--safety-rust);
+  font: 10px var(--app-font-mono, monospace);
+}
+
+.safety-infographic-copy {
+  max-width: 700px;
+}
+
+.safety-infographic-label {
+  margin: 2px 0 8px;
+  letter-spacing: .08em;
+}
+
+.safety-infographic-copy h2 {
+  margin: 0 0 9px;
+  color: var(--forest-ink);
+  font: 500 clamp(22px, 3.2vw, 29px)/1.15 var(--app-font-serif, Georgia, serif);
+  letter-spacing: -.025em;
+}
+
+.safety-infographic-copy > p:not(.safety-infographic-label) {
+  margin: 0;
+  color: #626d62;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.safety-infographic-copy .safety-infographic-note {
+  margin-top: 11px !important;
+  padding-left: 12px;
+  border-left: 2px solid #bd6746;
+  color: #786b5e !important;
+  font-size: 12px !important;
+}
+
+.safety-infographic-reminder {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 27px;
+  padding: 18px 20px;
+  background: #e1d8c5;
+  color: #5e685d;
+}
+
+.safety-infographic-reminder-mark {
+  flex: none;
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #a9583d;
+  border-radius: 50%;
+  color: #a9583d;
+  font: 13px var(--app-font-mono, monospace);
+}
+
+.safety-infographic-reminder p {
+  margin: 1px 0 0;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.safety-infographic-reminder strong {
+  color: var(--forest-ink);
+}
+
+@media (min-width: 760px) {
+  .safety-infographic-header {
+    width: min(100% - 64px, 1120px);
+    min-height: 82px;
+  }
+
+  .safety-infographic-main {
+    width: min(100% - 64px, 1000px);
+    padding-top: 76px;
+  }
+
+  .safety-infographic-steps {
+    margin-top: 52px;
+  }
+
+  .safety-infographic-step {
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 30px;
+    padding: 31px 24px;
+  }
+
+  .safety-infographic-illustration {
+    width: 76px;
+    height: 76px;
+  }
+
+  .safety-infographic-reminder {
+    margin: 34px 24px 0;
+    padding: 20px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .safety-infographic-header {
+    width: min(100% - 30px, 1120px);
+    min-height: 68px;
+    gap: 10px;
+  }
+
+  .safety-infographic-brand {
+    gap: 7px;
+    font-size: 16px;
+  }
+
+  .safety-infographic-back {
+    gap: 5px;
+    font-size: 10px;
+  }
+
+  .safety-infographic-main {
+    width: min(100% - 36px, 1000px);
+    padding-top: 44px;
+  }
+
+  .safety-infographic-step {
+    grid-template-columns: 54px minmax(0, 1fr);
+    gap: 14px;
+    padding: 21px 0;
+  }
+
+  .safety-infographic-illustration {
+    width: 51px;
+    height: 51px;
+  }
+
+  .safety-infographic-illustration svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .safety-infographic-index {
+    width: 21px;
+    height: 21px;
+    font-size: 9px;
+  }
+
+  .safety-infographic-copy > p:not(.safety-infographic-label) {
+    font-size: 12px;
+  }
+
+  .safety-infographic-reminder {
+    padding: 15px;
+  }
+}

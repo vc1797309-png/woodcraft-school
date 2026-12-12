@@ -1,0 +1,66 @@
+.workshop-roadmap { margin-top:26px; padding:25px; border:1px solid #d3ccbd; border-radius:18px; background:#f2efe6; }
+.workshop-roadmap-head { display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:22px; }
+.workshop-roadmap-head h3 { margin:4px 0 8px; font:500 25px var(--app-font-serif); color:var(--forest-ink); }
+.workshop-roadmap-head p { max-width:620px; margin:0; color:#77776d; font-size:12px; line-height:1.65; }
+.workshop-roadmap-progress { flex:0 0 170px; display:grid; gap:3px; text-align:right; color:#6d7168; font-size:11px; }
+.workshop-roadmap-progress strong { color:var(--forest-mid); font:500 19px var(--app-font-serif); }
+.workshop-roadmap-progress .progress-strip { height:5px; margin-top:8px; background:#dbd6ca; }
+.workshop-roadmap-stages { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0; margin:0; padding:0; list-style:none; }
+.workshop-roadmap-growth-link { display:inline-flex; min-height:42px; align-items:center; margin:18px 0 0; padding:9px 14px; border:1px solid #d3dacf; border-radius:9px; background:#eef0e8; color:var(--forest-mid); font-size:12px; line-height:1.4; text-decoration:none; }
+.workshop-roadmap-growth-link:hover { border-color:var(--sage-hover); background:#e7ece4; }
+.workshop-roadmap-growth-link:focus-visible { outline:2px solid var(--sage-focus); outline-offset:3px; }
+.workshop-roadmap-stage { position:relative; padding:0 12px 0 0; }
+.workshop-roadmap-stage::before { content:""; position:absolute; top:16px; left:32px; right:0; height:1px; background:#c9c4b7; }
+.workshop-roadmap-stage:last-child::before { display:none; }
+.workshop-roadmap-marker { position:relative; z-index:1; display:grid; place-items:center; width:34px; height:34px; border:1px solid #bdb7a9; border-radius:50%; background:#f2efe6; color:#657266; font:11px var(--app-font-mono); }
+.workshop-roadmap-stage.is-completed .workshop-roadmap-marker { color:#fff; border-color:var(--forest-mid); background:var(--forest-mid); }
+.workshop-roadmap-stage.is-available .workshop-roadmap-marker { color:#fff; border-color:#346e9a; background:#346e9a; }
+.workshop-roadmap-stage.is-current .workshop-roadmap-marker { box-shadow:0 0 0 4px #dce9f0; }
+.workshop-roadmap-stage.is-locked .workshop-roadmap-marker { color:#787b7b; border-color:#c4c5c2; background:#e5e5e1; }
+.workshop-roadmap-card { position:relative; display:flex; flex-direction:column; gap:7px; min-height:174px; margin-top:12px; padding:13px 12px; border:1px solid #d9d3c7; border-radius:11px; background:#faf8f3; color:#4d554b; transition:border-color .18s,transform .18s,background .18s; }
+.workshop-roadmap-stage.is-completed .workshop-roadmap-card { border-color:#8fa99a; background:#eef3ed; }
+.workshop-roadmap-stage.is-available .workshop-roadmap-card { border-color:#9db9cb; background:#edf4f8; }
+.workshop-roadmap-stage.is-locked .workshop-roadmap-card { border-color:#d8d8d2; background:#e9e9e5; color:#6c706e; }
+.workshop-roadmap-stage.is-available .workshop-roadmap-card:hover,.workshop-roadmap-stage.is-completed .workshop-roadmap-card:hover { transform:translateY(-2px); }
+.workshop-roadmap-card:focus-visible { outline:2px solid var(--sage-focus); outline-offset:3px; }
+.workshop-roadmap-card strong { color:var(--forest-ink); font:500 16px var(--app-font-serif); }
+.workshop-roadmap-stage.is-locked .workshop-roadmap-card strong { color:#626664; }
+.workshop-roadmap-description { color:#797a70; font-size:11px; line-height:1.5; }
+.workshop-roadmap-time { align-self:flex-start; padding:4px 7px; border:1px solid #d8d3c7; border-radius:99px; color:#646a61; font:9px var(--app-font-mono); }
+.workshop-roadmap-stage.is-completed .workshop-roadmap-time { border-color:#c2d3c4; background:#e4ede4; color:var(--forest-mid); }
+.workshop-roadmap-stage.is-available .workshop-roadmap-time { border-color:#c2d8e7; background:#e2edf4; color:#315e7b; }
+.workshop-roadmap-stage.is-locked .workshop-roadmap-time { border-color:#d1d2ce; background:#e1e2df; color:#757976; }
+.workshop-roadmap-status { color:#7b7669; font:9px var(--app-font-mono); letter-spacing:.06em; text-transform:uppercase; }
+.workshop-roadmap-link { margin-top:auto; color:var(--forest-mid); font-size:10px; }
+.workshop-roadmap-stage.is-available .workshop-roadmap-status { color:#315e7b; }
+.workshop-roadmap-stage.is-completed .workshop-roadmap-status { color:var(--forest-mid); }
+.workshop-roadmap-stage.is-locked .workshop-roadmap-status,.workshop-roadmap-link.is-muted { color:#7b7e7a; }
+.workshop-roadmap-exercises { margin-top:2px; border-top:1px solid #e0ddd3; color:#596556; font-size:10px; }
+.workshop-roadmap-exercises summary { display:flex; justify-content:space-between; gap:6px; padding:7px 0 3px; cursor:pointer; font-weight:600; }
+.workshop-roadmap-exercises summary span { color:#74806e; font-weight:400; white-space:nowrap; }
+.workshop-roadmap-exercises ul { display:grid; gap:5px; margin:4px 0 0; padding:0 0 0 13px; }
+.workshop-roadmap-exercises li { padding-left:1px; line-height:1.4; }
+.workshop-roadmap-exercises a { color:var(--forest-mid); text-decoration:underline; text-underline-offset:2px; }
+.workshop-roadmap-exercises a:focus-visible { outline:2px solid var(--sage-focus); outline-offset:2px; }
+.roadmap-exercise-done { display:block; color:var(--forest-mid); font-size:9px; }
+.workshop-roadmap-complete { min-height:36px; padding:7px 8px; border:1px solid #8caec3; border-radius:6px; background:#e3edf3; color:#315e7b; font-size:10px; cursor:pointer; }
+.workshop-roadmap-complete:hover { background:#d5e5ee; }
+.workshop-roadmap-complete:focus-visible { outline:2px solid #346e9a; outline-offset:2px; }
+.workshop-roadmap-complete.is-checked { border-color:#a9c1ac; background:#e2ece2; color:var(--forest-mid); }
+.workshop-roadmap-progress .progress-strip span { background:var(--forest-deep); }
+@media (max-width:900px) {
+  .workshop-roadmap-stages { grid-template-columns:repeat(3,minmax(0,1fr)); row-gap:18px; }
+  .workshop-roadmap-stage:nth-child(3)::before { display:none; }
+}
+@media (max-width:600px) {
+  .workshop-roadmap { padding:18px; }
+  .workshop-roadmap-head { align-items:flex-start; flex-direction:column; gap:15px; }
+  .workshop-roadmap-progress { flex-basis:auto; width:100%; grid-template-columns:auto 1fr; text-align:left; align-items:baseline; }
+  .workshop-roadmap-progress .progress-strip { grid-column:1 / -1; }
+  .workshop-roadmap-stages { grid-template-columns:1fr; gap:0; }
+  .workshop-roadmap-stage { display:grid; grid-template-columns:34px minmax(0,1fr); gap:0 12px; min-height:124px; padding:0; }
+  .workshop-roadmap-stage::before,.workshop-roadmap-stage:nth-child(3)::before { display:block; top:34px; bottom:0; left:16px; right:auto; width:1px; height:auto; }
+  .workshop-roadmap-stage:last-child::before { display:none; }
+  .workshop-roadmap-card { grid-column:2; margin:0 0 12px; min-height:110px; }
+  .workshop-roadmap-marker { grid-column:1; grid-row:1; }
+}

@@ -1,0 +1,29 @@
+.template-library { margin-top:28px; padding:22px; border:1px solid #d7d1c2; background:#f7f4eb; }
+.template-library-head { display:grid; gap:12px; margin-bottom:18px; }
+.template-library-head h2 { margin:5px 0 0; color:#283b33; font:500 28px/1.15 var(--app-font-serif); }
+.template-library-head > p { max-width:650px; margin:0; color:#697168; font-size:12px; line-height:1.6; }
+.template-library-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; align-items:start; }
+.template-card { min-width:0; padding:16px; border:1px solid #ddd7ca; background:#fbfaf5; }
+.template-card.is-locked { background:#efede5; }
+.template-card-top { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.template-card-icon { display:grid; width:38px; height:38px; place-items:center; border-radius:50%; background:#e6eadf; color:var(--forest-mid); }
+.template-format { padding:4px 7px; background:#ece9df; color:#6b7167; font:9px var(--app-font-mono); }
+.template-card h3 { margin:12px 0 6px; color:var(--forest-ink); font:500 18px/1.2 var(--app-font-serif); }
+.template-card > p { min-height:42px; margin:0 0 11px; color:#687066; font-size:11px; line-height:1.55; }
+.template-card > .template-locked-note { min-height:0; margin:0; padding:9px 0; border-top:1px solid #ddd7ca; color:#7a786d; font-size:10px; }
+.template-card > .template-reward { min-height:0; margin:9px 0 0; color:var(--forest-mid); font:9px/1.45 var(--app-font-mono); }
+.template-preview { border-top:1px solid #e1dccf; }
+.template-preview summary { padding:9px 0; color:var(--forest-mid); cursor:pointer; font-size:10px; font-weight:600; }
+.template-preview ul { max-height:180px; overflow:auto; margin:0; padding:0 0 8px 17px; color:#626960; font-size:10px; line-height:1.5; }
+.template-preview li + li { margin-top:4px; }
+.template-card-actions { display:flex; flex-wrap:wrap; gap:7px; margin-top:12px; }
+.template-card-actions button { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:40px; padding:8px 10px; font-size:10px; }
+.template-card-actions button:disabled { cursor:not-allowed; opacity:.5; }
+.template-print-error { margin:12px 0 0; color:#8a4d37; font-size:11px; }
+@media (min-width:900px) {
+  .template-library-head { grid-template-columns:minmax(0,1fr) minmax(260px,.8fr); align-items:end; }
+}
+@media (max-width:600px) {
+  .template-library { padding:16px; }
+  .template-library-grid { grid-template-columns:1fr; }
+}

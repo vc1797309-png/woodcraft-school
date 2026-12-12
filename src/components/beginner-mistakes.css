@@ -1,0 +1,36 @@
+/* Иллюстрации и разбор ошибок используют тот же природный тон, что и библиотека уроков. */
+.beginner-mistakes { background:#e9e5d9; }
+.beginner-mistake-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.beginner-mistake-card { min-width:0; overflow:hidden; border:1px solid #d0cabb; border-radius:13px; background:#f5f2e9; }
+.beginner-mistake-card { position:relative; border-left:4px solid var(--mistake-tone,#95654b); }
+.mistake-tone-electric { --mistake-tone:var(--error-electric); }
+.mistake-tone-hand { --mistake-tone:var(--error-hand); }
+.mistake-tone-measure { --mistake-tone:var(--error-measure); }
+.mistake-tone-joinery { --mistake-tone:var(--error-joinery); }
+.mistake-tone-finish { --mistake-tone:var(--error-finish); }
+.mistake-tone-fastener { --mistake-tone:var(--error-fastener); }
+.mistake-tone-assembly { --mistake-tone:var(--error-assembly); }
+.mistake-tone-process { --mistake-tone:var(--error-process); }
+.beginner-mistake-figure { margin:0; padding:14px 14px 0; }
+.mistake-illustration { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:4px; background:var(--pencil-paper, #f2efe6); }
+.beginner-mistake-figure figcaption { padding:7px 0 9px; color:#77796f; font:9px var(--app-font-mono); }
+.beginner-mistake-copy { padding:4px 18px 20px; }
+.beginner-mistake-category { display:inline-flex; align-items:center; gap:6px; color:#596258; font:9px var(--app-font-mono); letter-spacing:.08em; text-transform:uppercase; }
+.beginner-mistake-category i { width:8px; height:8px; border-radius:50%; background:var(--mistake-tone,#95654b); }
+.beginner-mistake-copy h3 { margin:7px 0 8px; color:var(--forest-ink); font:500 22px/1.16 var(--app-font-serif); }
+.beginner-mistake-copy p { color:#5f665c; font-size:12px; line-height:1.7; }
+.beginner-mistake-copy h4 { margin:17px 0 7px; color:var(--forest-muted); font:600 11px var(--app-font-sans); }
+.beginner-mistake-copy ol,.beginner-mistake-copy ul { margin:0; padding-left:19px; color:#60685d; font-size:11px; line-height:1.65; }
+.beginner-mistake-copy li + li { margin-top:6px; }
+.beginner-mistake-copy aside { margin-top:18px; padding:11px 12px; border-left:2px solid #9aa995; background:#e8e8dd; }
+.beginner-mistake-copy aside h4 { margin-top:0; }
+.mistake-lesson-link { display:inline-flex; align-items:center; gap:4px; min-height:40px; margin-top:14px; color:var(--forest-mid); font-size:11px; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+.mistake-lesson-link:hover { color:#a9583d; }
+@media (max-width:1000px) {
+  .beginner-mistake-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:680px) {
+  .beginner-mistake-grid { grid-template-columns:1fr; gap:11px; }
+  .beginner-mistake-copy { padding-inline:16px; }
+  .beginner-mistake-copy h3 { font-size:24px; }
+}

@@ -1,0 +1,198 @@
+.project-details-tabs { margin:22px 0; }
+.project-required-lessons { margin:22px 0; padding:17px 19px; border:1px solid #d7d1c2; border-radius:7px; background:#f7f4eb; }
+.project-required-lessons h3 { margin:0 0 8px!important; color:var(--forest-mid); font:600 13px/1.5 var(--app-font-sans)!important; }
+.project-required-lessons ul { margin:0; padding-left:20px; }
+.project-required-lessons a { color:var(--forest-mid); text-underline-offset:3px; }
+.project-required-lessons li { margin:4px 0; }
+.project-tab-list { display:flex; gap:4px; overflow-x:auto; padding:0 0 7px; border-bottom:1px solid #d4cebf; scrollbar-width:thin; }
+.project-tab-list button { flex:0 0 auto; padding:10px 12px; border:0; border-radius:9px 9px 0 0; background:transparent; color:#72746a; font:500 12px var(--app-font-sans); cursor:pointer; }
+.project-tab-list button[aria-selected="true"] { color:var(--forest-ink); background:#ede9df; box-shadow:inset 0 -2px var(--forest-mid); }
+.project-tab-list button:focus-visible { outline:2px solid #a9583d; outline-offset:-2px; }
+.project-tab-panel { padding:18px 2px 2px; color:#51564e; font-size:14px; line-height:1.7; }
+.project-tab-panel[hidden] { display:none; }
+.project-tab-panel > p:first-child { margin-top:0; }
+.project-tab-panel h3 { margin:22px 0 9px; color:var(--forest-ink); font:500 19px var(--app-font-serif); }
+.project-hint { padding:12px 14px; border-left:2px solid #a9583d; background:#f4f0e8; color:#62665e; font-size:12px; }
+.project-description-overview { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(220px,.75fr); gap:20px; align-items:start; }
+.project-safety-note { margin:18px 0; padding:16px 18px; border:1px solid #d6b795; border-left:4px solid #9c633f; border-radius:8px; background:#f4eadc; color:#46372d; }
+.project-safety-note strong { display:block; margin-bottom:6px; color:#754b33; font:700 12px var(--app-font-mono); letter-spacing:.04em; text-transform:uppercase; }
+.project-safety-note p { margin:0; line-height:1.65; }
+.dark .project-safety-note { border-color:#7a634c; border-left-color:#c28c60; background:#3a342d; color:#ede4d7; }
+.dark .project-safety-note strong { color:#e8bc91; }
+.project-description-copy { min-width:0; }
+.project-description-copy > p:first-child { margin-top:0; }
+.project-finished-illustration { min-width:0; margin:0; padding:8px; border:1px solid #d8d2c5; border-radius:10px; background:var(--pencil-paper, #f2efe6); }
+.project-finished-illustration img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:5px; }
+.project-finished-illustration figcaption { padding:7px 3px 1px; color:#6c6d64; font-size:11px; line-height:1.5; }
+.project-facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:16px 0; }
+.project-facts div { display:grid; gap:3px; padding:11px 13px; border:1px solid #ded8cc; border-radius:10px; background:#f8f6f0; }
+.project-facts span { color:#77776d; font-size:10px; text-transform:uppercase; letter-spacing:.06em; }
+.project-facts strong { color:var(--forest-mid); font-size:13px; }
+.project-tool-list,.project-step-list { padding-left:21px; }
+.project-tool-list li,.project-step-list li { margin:0 0 8px; }
+.project-tool-list strong { color:var(--forest-mid); }
+.project-tool-checklist { margin:18px 0 22px; padding:16px; border:1px solid #d8d2c5; border-radius:10px; background:#f7f4eb; }
+.project-checklist-heading { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+.project-checklist-heading h3 { margin:0 0 10px; }
+.project-checklist-heading > span { color:#6c7468; font:10px var(--app-font-mono); }
+.project-tool-checklist ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px 10px; margin:0; padding:0; list-style:none; }
+.project-tool-checklist li { min-width:0; }
+.project-tool-checklist label { display:flex; min-height:44px; align-items:flex-start; gap:9px; padding:9px 10px; border:1px solid #ded8cb; border-radius:7px; background:#faf8f3; cursor:pointer; color:#565e55; font-size:11px; line-height:1.45; }
+.project-tool-checklist label:has(input:checked) { border-color:#aac1ad; background:#eaf0e8; }
+.project-tool-checklist input { flex:none; width:16px; height:16px; accent-color:var(--forest-mid); }
+.project-tool-checklist label strong { display:block; margin-bottom:2px; color:var(--forest-mid); font-size:9px; text-transform:uppercase; letter-spacing:.04em; }
+.project-tool-checklist input:focus-visible { outline:2px solid #a9583d; outline-offset:2px; }
+.project-print-actions { display:flex; justify-content:flex-end; flex-wrap:wrap; gap:8px; margin:0 0 14px; }
+.project-print-button { display:inline-flex; min-height:40px; align-items:center; gap:8px; }
+.project-scheme-download { display:inline-flex; min-height:40px; align-items:center; gap:8px; text-decoration:none; }
+.project-scheme-download:focus-visible { outline:2px solid #a9583d; outline-offset:2px; }
+.project-drawing-sheet { padding:14px; border:1px solid #d3cbb9; border-radius:12px; background:#f2efe6; }
+.project-drawing-sheet .blueprint { margin:0; }
+.blueprint-zoom-trigger { display:block; width:100%; padding:0; border:0; background:transparent; color:inherit; cursor:zoom-in; text-align:inherit; }
+.blueprint-zoom-trigger:focus-visible { outline:2px solid var(--forest-mid); outline-offset:3px; }
+.blueprint-zoom-trigger > span { display:block; margin-top:5px; color:#72746a; font-size:10px; text-align:right; }
+.blueprint-lightbox { position:fixed; inset:0; width:min(96vw,1400px); height:min(94dvh,1000px); max-width:none; max-height:none; margin:auto; padding:0; overflow:visible; border:0; background:transparent; color:#303a32; }
+.blueprint-lightbox::backdrop { background:rgba(20,27,23,.82); }
+.blueprint-lightbox-shell { display:flex; width:100%; height:100%; flex-direction:column; overflow:hidden; border:1px solid #cbc4b6; border-radius:16px; background:#f5f2e9; box-shadow:0 20px 70px rgba(0,0,0,.28); }
+.blueprint-lightbox-toolbar { display:flex; min-height:58px; align-items:center; justify-content:space-between; gap:12px; padding:8px 14px; border-bottom:1px solid #d8d2c5; background:#faf9f6; }
+.blueprint-lightbox-title { color:var(--forest-ink); font:500 17px var(--app-font-serif); }
+.blueprint-lightbox-controls { display:flex; align-items:center; gap:8px; }
+.blueprint-lightbox-controls button { display:grid; width:40px; height:40px; place-items:center; border:1px solid #d4cebf; border-radius:9px; background:#fff; color:var(--forest-mid); cursor:pointer; }
+.blueprint-lightbox-controls button:hover:not(:disabled) { background:#e9eee8; }
+.blueprint-lightbox-controls button:focus-visible { outline:2px solid var(--forest-mid); outline-offset:2px; }
+.blueprint-lightbox-controls button:disabled { opacity:.45; cursor:not-allowed; }
+.blueprint-lightbox-controls span { min-width:44px; color:#66695f; font:11px var(--app-font-mono); text-align:center; }
+.blueprint-lightbox-viewport { flex:1; min-height:0; overflow:auto; padding:14px; overscroll-behavior:contain; touch-action:pan-x pan-y; }
+.blueprint-lightbox-scaled { min-width:100%; margin:0 auto; }
+.blueprint-lightbox-scaled .blueprint-sheet { margin:0; }
+.blueprint-lightbox-hint { margin:0; padding:8px 14px 10px; color:#72746a; font-size:11px; text-align:center; }
+.project-pencil-illustration { margin:18px 0 0; padding:10px; border:1px solid #d8d2c5; border-radius:10px; background:var(--pencil-paper, #f2efe6); }
+.project-pencil-illustration img { display:block; width:100%; height:auto; border-radius:5px; }
+.project-pencil-illustration figcaption { padding:8px 3px 1px; color:#6c6d64; font-size:11px; line-height:1.5; }
+.project-drawing-disclaimer { margin:14px 0 0!important; color:#75766e; font-size:11px!important; line-height:1.55!important; }
+.project-table-wrap { width:100%; overflow-x:auto; border:1px solid #d9d3c7; border-radius:10px; background:#faf8f3; }
+.project-material-table { width:100%; border-collapse:collapse; font-size:12px; line-height:1.55; }
+.project-material-table th,.project-material-table td { padding:10px 12px; border-bottom:1px solid #e3ded3; text-align:left; vertical-align:top; }
+.project-material-table thead th { color:var(--forest-mid); background:#eeebe2; font-size:10px; letter-spacing:.04em; text-transform:uppercase; white-space:nowrap; }
+.project-material-table tbody th { min-width:130px; color:#50564f; font-weight:600; }
+.project-material-table tbody td { min-width:110px; color:#686a62; }
+.project-material-table tr:last-child th,.project-material-table tr:last-child td { border-bottom:0; }
+.project-sku-note { margin:8px 0 16px; color:#75766e; font-size:11px; line-height:1.6; }
+.project-time-breakdown { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:12px 20px; margin:22px 0; padding:17px; border:1px solid #d8d2c5; border-radius:11px; background:#f5f2e9; }
+.project-time-breakdown h3 { margin:3px 0 4px; }
+.project-time-breakdown > div:first-child p { max-width:54ch; margin:0; color:#73766d; font-size:11px; line-height:1.6; }
+.project-time-total { display:grid; align-content:start; gap:3px; text-align:right; }
+.project-time-total span { color:#73766d; font:9px var(--app-font-mono); text-transform:uppercase; }
+.project-time-total strong { color:var(--forest-mid); font:500 20px var(--app-font-serif); }
+.project-time-breakdown ul { grid-column:1 / -1; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px; margin:0; padding:0; list-style:none; }
+.project-time-breakdown li { display:grid; gap:4px; min-width:0; padding:9px; border:1px solid #dfd9cc; border-radius:7px; background:#faf8f3; }
+.project-time-breakdown li span { color:#73766d; font-size:10px; }
+.project-time-breakdown li strong { color:#3b5948; font:10px var(--app-font-mono); }
+@media (max-width:600px) {
+  .project-tab-list button { padding:10px 8px; font-size:11px; }
+  .project-tab-panel { font-size:13px; }
+  .project-tab-panel h3 { font-size:17px; }
+  .project-description-overview { grid-template-columns:minmax(0,1fr); gap:12px; }
+  .project-facts { grid-template-columns:1fr; }
+  .project-material-table { min-width:720px; }
+  .project-tool-checklist ul { grid-template-columns:1fr; }
+  .project-time-breakdown { grid-template-columns:1fr; gap:10px; }
+  .project-time-total { display:flex; align-items:baseline; justify-content:space-between; text-align:left; }
+  .project-time-breakdown ul { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .project-print-actions { justify-content:flex-start; }
+  .project-print-button,.project-scheme-download { flex:1 1 150px; justify-content:center; }
+  .project-drawing-sheet { padding:8px; }
+  .blueprint-lightbox { inset:0; width:100vw; height:100dvh; border-radius:0; }
+  .blueprint-lightbox-shell { border:0; border-radius:0; }
+  .blueprint-lightbox-toolbar { padding:7px 10px; }
+  .blueprint-lightbox-title { font-size:14px; }
+  .blueprint-lightbox-controls { gap:5px; }
+  .blueprint-lightbox-controls button { width:38px; height:38px; }
+  .blueprint-lightbox-viewport { padding:8px; }
+}
+
+@media print {
+  @page { size:A4 portrait; margin:15mm; }
+  body.printing-project { color:#111!important; background:#fff!important; }
+  body.printing-project * { visibility:hidden!important; box-shadow:none!important; text-shadow:none!important; }
+  body.printing-project .material-page .material-article,
+  body.printing-project .material-page .material-article *,
+  body.printing-project .project-modal,
+  body.printing-project .project-modal * { visibility:visible!important; }
+  body.printing-project .app-shell:not(.material-page) > *:not(.project-modal) { display:none!important; }
+  body.printing-project .app-shell:not(.material-page) > .project-modal { display:block!important; position:static!important; width:100%!important; max-width:none!important; max-height:none!important; margin:0!important; padding:0!important; overflow:visible!important; border:0!important; border-radius:0!important; background:#fff!important; color:#111!important; }
+  body.printing-project .project-modal > :not(.modal-meta):not(#project-modal-title):not(.project-details-tabs) { display:none!important; }
+  body.printing-project .material-topbar,
+  body.printing-project .material-footer,
+  body.printing-project .material-article > .related-materials,
+  body.printing-project .material-progress-button { display:none!important; }
+  body.printing-project .material-page-main { width:100%!important; max-width:none!important; margin:0!important; padding:0!important; }
+  body.printing-project .material-article { max-width:none!important; margin:0!important; padding:0!important; }
+  body.printing-project .material-article-head { margin:0 0 5mm!important; padding:0 0 4mm!important; }
+  body.printing-project .material-article-head h1,
+  body.printing-project #project-modal-title { margin:0 0 2mm!important; color:#111!important; font-size:22pt!important; }
+  body.printing-project .material-article-head .section-kicker,
+  body.printing-project .material-time,
+  body.printing-project .project-modal .modal-meta { display:block!important; color:#333!important; font-size:9pt!important; }
+  body.printing-project .material-article-head .material-lead { margin:0!important; color:#222!important; font-size:10pt!important; }
+  body.printing-project .material-copy { padding:0!important; }
+  body.printing-project .project-details-tabs { margin:0!important; }
+  body.printing-project .project-tab-list,
+  body.printing-project .project-print-actions,
+  body.printing-project .project-template-action,
+  body.printing-project .project-facts,
+  body.printing-project .project-description-copy .project-hint,
+  body.printing-project .project-finished-illustration,
+  body.printing-project .project-steps-heading,
+  body.printing-project .project-step-list,
+  body.printing-project .project-pencil-illustration,
+  body.printing-project .project-volume-calculator,
+  body.printing-project .project-drawing-disclaimer,
+  body.printing-project .project-tab-panel > .project-drawing-disclaimer,
+  body.printing-project .blueprint-zoom-trigger > span,
+  body.printing-project .blueprint-lightbox { display:none!important; }
+  body.printing-project .project-tab-panel,
+  body.printing-project .project-tab-panel[hidden] { display:block!important; padding:0 0 5mm!important; break-inside:auto; }
+  body.printing-project .project-description-overview { display:block!important; }
+  body.printing-project .project-description-copy > p:first-child { margin:0 0 3mm!important; color:#111!important; font-size:10pt!important; }
+  body.printing-project .project-tool-list,
+  body.printing-project .project-tool-list strong { color:#111!important; font-size:9pt!important; }
+  body.printing-project .project-tool-checklist { margin:0 0 3mm!important; padding:0!important; border:0!important; background:#fff!important; }
+  body.printing-project .project-checklist-heading { justify-content:flex-start!important; gap:8mm!important; }
+  body.printing-project .project-checklist-heading > span { color:#333!important; font-size:8pt!important; }
+  body.printing-project .project-tool-checklist ul { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:1mm 3mm!important; }
+  body.printing-project .project-tool-checklist label { min-height:0!important; padding:1mm!important; border:0!important; background:#fff!important; color:#111!important; font-size:8.5pt!important; }
+  body.printing-project .project-tool-checklist label strong { color:#111!important; font-size:7pt!important; }
+  body.printing-project .project-tool-checklist input { width:4mm!important; height:4mm!important; appearance:none!important; border:1px solid #222!important; background:#fff!important; }
+  body.printing-project .project-tool-checklist input:checked::after { content:"✓"; display:block; color:#111; font-size:8pt; line-height:3mm; text-align:center; }
+  body.printing-project .project-time-breakdown { break-inside:avoid; padding:3mm!important; border-color:#888!important; background:#fff!important; color:#111!important; }
+  body.printing-project .project-time-breakdown li { padding:2mm!important; background:#fff!important; }
+  body.printing-project .project-time-breakdown li span,
+  body.printing-project .project-time-breakdown li strong,
+  body.printing-project .project-time-breakdown > div:first-child p,
+  body.printing-project .project-sku-note { color:#222!important; font-size:8pt!important; }
+  body.printing-project .material-page .project-description-copy > p:first-child { display:none!important; }
+  body.printing-project .project-details-tabs h3 { margin:3mm 0 1mm!important; color:#111!important; font-size:12pt!important; }
+  body.printing-project .project-tool-list { margin:0 0 3mm!important; padding-left:5mm!important; }
+  body.printing-project .project-drawing-sheet,
+  body.printing-project .blueprint-sheet { padding:2mm!important; border:0!important; border-radius:0!important; background:#fff!important; background-image:none!important; color:#111!important; }
+  body.printing-project .blueprint-zoom-trigger { cursor:default!important; }
+  body.printing-project .blueprint svg { max-height:95mm; filter:grayscale(1); }
+  body.printing-project .bp-dim,
+  body.printing-project .bp-line,
+  body.printing-project .bp-thin,
+  body.printing-project .bp-hidden { stroke:#111!important; }
+  body.printing-project .bp-dim-text,
+  body.printing-project .bp-label { fill:#111!important; }
+  body.printing-project .blueprint-level { color:#111!important; border:1px solid #777!important; background:#fff!important; }
+  body.printing-project .blueprint-disclaimer { color:#333!important; font-size:8pt!important; }
+  body.printing-project .blueprint-lists { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:4mm!important; }
+  body.printing-project .blueprint-lists h4,
+  body.printing-project .blueprint-lists li { color:#111!important; font-size:9pt!important; }
+  body.printing-project .project-table-wrap { overflow:visible!important; border-color:#888!important; }
+  body.printing-project .project-material-table { width:100%!important; min-width:0!important; color:#111!important; font-size:8.5pt!important; }
+  body.printing-project .project-material-table th,
+  body.printing-project .project-material-table td { min-width:0!important; padding:2mm!important; border-color:#aaa!important; color:#111!important; }
+  body.printing-project .project-material-table thead th { color:#111!important; background:#eee!important; }
+  body.printing-project .project-material-table tr { break-inside:avoid; }
+}

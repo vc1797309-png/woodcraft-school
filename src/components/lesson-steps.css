@@ -1,0 +1,6 @@
+.lesson-step-list { list-style:decimal; }
+.lesson-long-steps { margin:12px 0 0; border:1px solid #d7d2c5; border-radius:10px; background:#f8f5ed; }
+.lesson-long-steps summary { padding:12px 16px; color:#365b49; font-weight:650; cursor:pointer; }
+.lesson-long-steps summary:focus-visible { outline:3px solid #78937e; outline-offset:3px; border-radius:8px; }
+.lesson-long-steps .lesson-step-list { padding:0 20px 14px 42px; margin:0; }
+.lesson-long-steps li { padding:4px 0 4px 4px; }

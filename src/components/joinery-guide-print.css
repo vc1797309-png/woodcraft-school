@@ -1,0 +1,27 @@
+.joinery-guide-print-button { display:inline-flex; align-items:center; gap:8px; min-height:42px; margin-top:12px; }
+.joinery-guide-print-sheet { display:none; }
+
+@media print {
+  @page { size:A4 portrait; margin:11mm; }
+  body.printing-joinery-guide > #root { display:none!important; }
+  body.printing-joinery-guide > .joinery-guide-print-sheet {
+    display:block!important;
+    position:static;
+    width:100%;
+    padding:0;
+    color:#202821!important;
+    background:#fff!important;
+    font:9pt/1.4 Arial,sans-serif;
+  }
+  body.printing-joinery-guide .joinery-guide-print-sheet header { margin-bottom:7mm; }
+  body.printing-joinery-guide .joinery-guide-print-sheet header > p:first-child { color:#566b5a!important; font-size:7pt; letter-spacing:.1em; }
+  body.printing-joinery-guide .joinery-guide-print-sheet h1 { margin:2mm 0; color:#263b30!important; font-size:20pt; }
+  body.printing-joinery-guide .joinery-guide-print-sheet header > p:last-child { max-width:170mm; color:#4e584f!important; }
+  body.printing-joinery-guide .joinery-guide-print-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5mm; }
+  body.printing-joinery-guide .joinery-guide-print-grid article { display:grid; grid-template-columns:35mm minmax(0,1fr); gap:3mm; align-items:start; padding:2.5mm; border:.25mm solid #c9cfc7; break-inside:avoid; }
+  body.printing-joinery-guide .joinery-guide-print-grid img { width:35mm; height:25mm; object-fit:contain; }
+  body.printing-joinery-guide .joinery-guide-print-grid h2 { margin:0 0 1.5mm; color:#263b30!important; font-size:10pt; }
+  body.printing-joinery-guide .joinery-guide-print-grid p { margin:0 0 1.5mm; color:#303a32!important; font-size:8pt; }
+  body.printing-joinery-guide .joinery-guide-print-grid small { color:#586258!important; font-size:7pt; }
+  body.printing-joinery-guide .joinery-guide-print-sheet footer { margin-top:6mm; padding-top:2mm; border-top:.25mm solid #aeb6ac; color:#4e584f!important; font-size:7pt; }
+}
